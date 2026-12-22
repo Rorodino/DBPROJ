@@ -1,0 +1,1607 @@
+{
+  "url": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/NIBRS_GroupA_Crime_Data/FeatureServer/0/query?f=json&where=CrimeDateTime+%3E%3D+TIMESTAMP+%272024-01-01+00%3A00%3A00%27+AND+CrimeDateTime+%3C+TIMESTAMP+%272025-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=Description%2CNew_District&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22RowID%22%2C+%22outStatisticFieldName%22%3A+%22record_count%22%7D%5D&returnGeometry=false&orderByFields=Description%2CNew_District",
+  "response": {
+    "objectIdFieldName": "RowID",
+    "uniqueIdField": {
+      "name": "RowID",
+      "isSystemMaintained": true
+    },
+    "globalIdFieldName": "",
+    "geometryType": "esriGeometryPoint",
+    "spatialReference": {
+      "wkid": 4326,
+      "latestWkid": 4326
+    },
+    "fields": [
+      {
+        "name": "record_count",
+        "type": "esriFieldTypeInteger",
+        "alias": "record_count",
+        "sqlType": "sqlTypeInteger",
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "Description",
+        "type": "esriFieldTypeString",
+        "alias": "Description",
+        "sqlType": "sqlTypeOther",
+        "length": 100,
+        "domain": null,
+        "defaultValue": null
+      },
+      {
+        "name": "New_District",
+        "type": "esriFieldTypeString",
+        "alias": "New_District",
+        "sqlType": "sqlTypeOther",
+        "length": 120,
+        "domain": null,
+        "defaultValue": null
+      }
+    ],
+    "features": [
+      {
+        "attributes": {
+          "record_count": 738,
+          "Description": "AGG. ASSAULT",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 581,
+          "Description": "AGG. ASSAULT",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 566,
+          "Description": "AGG. ASSAULT",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 507,
+          "Description": "AGG. ASSAULT",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 552,
+          "Description": "AGG. ASSAULT",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 641,
+          "Description": "AGG. ASSAULT",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 506,
+          "Description": "AGG. ASSAULT",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 557,
+          "Description": "AGG. ASSAULT",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 783,
+          "Description": "AGG. ASSAULT",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "ANIMAL CRUELTY",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "ANIMAL CRUELTY",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "ANIMAL CRUELTY",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "ANIMAL CRUELTY",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "ANIMAL CRUELTY",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "ANIMAL CRUELTY",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 19,
+          "Description": "ARSON",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 9,
+          "Description": "ARSON",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 10,
+          "Description": "ARSON",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 9,
+          "Description": "ARSON",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 10,
+          "Description": "ARSON",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 10,
+          "Description": "ARSON",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 22,
+          "Description": "ARSON",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 13,
+          "Description": "ARSON",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 23,
+          "Description": "ARSON",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "AUTO THEFT",
+          "New_District": ""
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 542,
+          "Description": "AUTO THEFT",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 480,
+          "Description": "AUTO THEFT",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1104,
+          "Description": "AUTO THEFT",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 700,
+          "Description": "AUTO THEFT",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 633,
+          "Description": "AUTO THEFT",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 768,
+          "Description": "AUTO THEFT",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 898,
+          "Description": "AUTO THEFT",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 520,
+          "Description": "AUTO THEFT",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 458,
+          "Description": "AUTO THEFT",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 432,
+          "Description": "BURGLARY",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 308,
+          "Description": "BURGLARY",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 264,
+          "Description": "BURGLARY",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 367,
+          "Description": "BURGLARY",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 338,
+          "Description": "BURGLARY",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 495,
+          "Description": "BURGLARY",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 391,
+          "Description": "BURGLARY",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 351,
+          "Description": "BURGLARY",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 390,
+          "Description": "BURGLARY",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1591,
+          "Description": "COMMON ASSAULT",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1092,
+          "Description": "COMMON ASSAULT",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 979,
+          "Description": "COMMON ASSAULT",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 911,
+          "Description": "COMMON ASSAULT",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 885,
+          "Description": "COMMON ASSAULT",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1059,
+          "Description": "COMMON ASSAULT",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1121,
+          "Description": "COMMON ASSAULT",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1141,
+          "Description": "COMMON ASSAULT",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1202,
+          "Description": "COMMON ASSAULT",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "DRUG/NARCOTIC VIOLATIONS",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 5,
+          "Description": "DRUG/NARCOTIC VIOLATIONS",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 3,
+          "Description": "EXTORTION",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 5,
+          "Description": "EXTORTION",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 12,
+          "Description": "EXTORTION",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 7,
+          "Description": "EXTORTION",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 5,
+          "Description": "EXTORTION",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 7,
+          "Description": "EXTORTION",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "EXTORTION",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "EXTORTION",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "EXTORTION",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 370,
+          "Description": "FRAUD",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 199,
+          "Description": "FRAUD",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 333,
+          "Description": "FRAUD",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 313,
+          "Description": "FRAUD",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 225,
+          "Description": "FRAUD",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "FRAUD",
+          "New_District": "OUT OF JURISDICTION"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 315,
+          "Description": "FRAUD",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 249,
+          "Description": "FRAUD",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 181,
+          "Description": "FRAUD",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 150,
+          "Description": "FRAUD",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 13,
+          "Description": "HOMICIDE",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 25,
+          "Description": "HOMICIDE",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 14,
+          "Description": "HOMICIDE",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 18,
+          "Description": "HOMICIDE",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 26,
+          "Description": "HOMICIDE",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 20,
+          "Description": "HOMICIDE",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 20,
+          "Description": "HOMICIDE",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 24,
+          "Description": "HOMICIDE",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 36,
+          "Description": "HOMICIDE",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "HUMAN TRAFFICKING",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "HUMAN TRAFFICKING",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "HUMAN TRAFFICKING",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "HUMAN TRAFFICKING",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "HUMAN TRAFFICKING",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 201,
+          "Description": "INTIMIDATION",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 170,
+          "Description": "INTIMIDATION",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 159,
+          "Description": "INTIMIDATION",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 110,
+          "Description": "INTIMIDATION",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 134,
+          "Description": "INTIMIDATION",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 185,
+          "Description": "INTIMIDATION",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 188,
+          "Description": "INTIMIDATION",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 161,
+          "Description": "INTIMIDATION",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 121,
+          "Description": "INTIMIDATION",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "KIDNAPPING",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 3,
+          "Description": "KIDNAPPING",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "KIDNAPPING",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 9,
+          "Description": "KIDNAPPING",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 6,
+          "Description": "KIDNAPPING",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 3,
+          "Description": "KIDNAPPING",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 5,
+          "Description": "KIDNAPPING",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 11,
+          "Description": "KIDNAPPING",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 11,
+          "Description": "KIDNAPPING",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 3,
+          "Description": "LARCENY",
+          "New_District": ""
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1021,
+          "Description": "LARCENY",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 582,
+          "Description": "LARCENY",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 546,
+          "Description": "LARCENY",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 626,
+          "Description": "LARCENY",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 473,
+          "Description": "LARCENY",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 779,
+          "Description": "LARCENY",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 727,
+          "Description": "LARCENY",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 470,
+          "Description": "LARCENY",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 561,
+          "Description": "LARCENY",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": ""
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 388,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 293,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 704,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 356,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 347,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 825,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 525,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 264,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 222,
+          "Description": "LARCENY FROM AUTO",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 155,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 189,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 217,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 171,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 222,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 242,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 397,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 200,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 165,
+          "Description": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "PORNOGRAPHY",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "PORNOGRAPHY",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 3,
+          "Description": "PORNOGRAPHY",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 9,
+          "Description": "PORNOGRAPHY",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "PORNOGRAPHY",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 3,
+          "Description": "PORNOGRAPHY",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "PORNOGRAPHY",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "PORNOGRAPHY",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 2,
+          "Description": "PORNOGRAPHY",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 54,
+          "Description": "RAPE",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 39,
+          "Description": "RAPE",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 38,
+          "Description": "RAPE",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 34,
+          "Description": "RAPE",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 48,
+          "Description": "RAPE",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 51,
+          "Description": "RAPE",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 37,
+          "Description": "RAPE",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 30,
+          "Description": "RAPE",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 41,
+          "Description": "RAPE",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 649,
+          "Description": "ROBBERY",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 287,
+          "Description": "ROBBERY",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 330,
+          "Description": "ROBBERY",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 317,
+          "Description": "ROBBERY",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 259,
+          "Description": "ROBBERY",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 492,
+          "Description": "ROBBERY",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 268,
+          "Description": "ROBBERY",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 253,
+          "Description": "ROBBERY",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 401,
+          "Description": "ROBBERY",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 51,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 42,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 75,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 45,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 76,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 58,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 66,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 38,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 50,
+          "Description": "ROBBERY - CARJACKING",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 98,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 39,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 42,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 69,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 60,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 100,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 45,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 22,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 52,
+          "Description": "ROBBERY - COMMERCIAL",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 33,
+          "Description": "SEX OFFENSES",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 23,
+          "Description": "SEX OFFENSES",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 25,
+          "Description": "SEX OFFENSES",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 26,
+          "Description": "SEX OFFENSES",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 22,
+          "Description": "SEX OFFENSES",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 41,
+          "Description": "SEX OFFENSES",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 23,
+          "Description": "SEX OFFENSES",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 13,
+          "Description": "SEX OFFENSES",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 25,
+          "Description": "SEX OFFENSES",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1215,
+          "Description": "SHOPLIFTING",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 222,
+          "Description": "SHOPLIFTING",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 176,
+          "Description": "SHOPLIFTING",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 666,
+          "Description": "SHOPLIFTING",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 323,
+          "Description": "SHOPLIFTING",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 679,
+          "Description": "SHOPLIFTING",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 245,
+          "Description": "SHOPLIFTING",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 87,
+          "Description": "SHOPLIFTING",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 138,
+          "Description": "SHOPLIFTING",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 8,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 5,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 8,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 7,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 5,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 9,
+          "Description": "STOLEN PROPERTY",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1078,
+          "Description": "VANDALISM",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 901,
+          "Description": "VANDALISM",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 942,
+          "Description": "VANDALISM",
+          "New_District": "NORTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1000,
+          "Description": "VANDALISM",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 830,
+          "Description": "VANDALISM",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1013,
+          "Description": "VANDALISM",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1009,
+          "Description": "VANDALISM",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 995,
+          "Description": "VANDALISM",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 828,
+          "Description": "VANDALISM",
+          "New_District": "WESTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "WEAPON VIOLATIONS",
+          "New_District": "CENTRAL"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "WEAPON VIOLATIONS",
+          "New_District": "EASTERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "WEAPON VIOLATIONS",
+          "New_District": "NORTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 3,
+          "Description": "WEAPON VIOLATIONS",
+          "New_District": "NORTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "WEAPON VIOLATIONS",
+          "New_District": "SOUTHEAST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "WEAPON VIOLATIONS",
+          "New_District": "SOUTHERN"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 1,
+          "Description": "WEAPON VIOLATIONS",
+          "New_District": "SOUTHWEST"
+        }
+      },
+      {
+        "attributes": {
+          "record_count": 4,
+          "Description": "WEAPON VIOLATIONS",
+          "New_District": "WESTERN"
+        }
+      }
+    ]
+  }
+}

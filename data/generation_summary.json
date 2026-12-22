@@ -1,0 +1,3370 @@
+{
+  "seed": 4152026,
+  "case_count": 400,
+  "table_counts": {
+    "Courts": 3,
+    "Cases": 400,
+    "People": 978,
+    "CaseParticipants": 2299,
+    "Incidents": 263,
+    "CaseIncidents": 264,
+    "CrimeScenes": 264,
+    "SceneIndividuals": 264,
+    "IncidentEvents": 264,
+    "Evidence": 280,
+    "Weapons": 2,
+    "BiologicalEvidence": 2,
+    "Laboratories": 2,
+    "ForensicExaminations": 300,
+    "ToxicologyResults": 1,
+    "MedicalFindings": 3,
+    "ChainOfCustody": 560,
+    "WitnessStatements": 169,
+    "StatementConflicts": 1,
+    "ExpertTestimony": 24,
+    "DigitalEvidence": 186,
+    "Communications": 95,
+    "SurveillanceFootage": 91,
+    "FootageIndividuals": 91,
+    "Hearings": 365,
+    "Motions": 30,
+    "MotionEvidence": 1,
+    "EvidenceAdmissibility": 281,
+    "Charges": 265,
+    "EvidenceUsage": 281,
+    "Verdicts": 154,
+    "Sentences": 150,
+    "CivilClaims": 155,
+    "Damages": 155,
+    "Appeals": 2,
+    "RelatedCases": 1
+  },
+  "cases": [
+    {
+      "case_id": 1,
+      "group": "demonstration",
+      "type": "Criminal",
+      "offense": "Homicide",
+      "district": "CENTRAL",
+      "outcome": "Mixed verdicts",
+      "arrest_to_disposition_days": 240
+    },
+    {
+      "case_id": 2,
+      "group": "demonstration",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 3,
+      "group": "demonstration",
+      "type": "Criminal",
+      "offense": "Suspected poisoning",
+      "district": "CENTRAL",
+      "outcome": "Guilty",
+      "arrest_to_disposition_days": 160
+    },
+    {
+      "case_id": 4,
+      "group": "demonstration",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "CENTRAL",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 60
+    },
+    {
+      "case_id": 5,
+      "group": "demonstration",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 6,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "WESTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 211
+    },
+    {
+      "case_id": 7,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 55
+    },
+    {
+      "case_id": 8,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 86
+    },
+    {
+      "case_id": 9,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "WESTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 24
+    },
+    {
+      "case_id": 10,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 110
+    },
+    {
+      "case_id": 11,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 106
+    },
+    {
+      "case_id": 12,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "EASTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 4
+    },
+    {
+      "case_id": 13,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 62
+    },
+    {
+      "case_id": 14,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "CENTRAL",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 249
+    },
+    {
+      "case_id": 15,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 325
+    },
+    {
+      "case_id": 16,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 19
+    },
+    {
+      "case_id": 17,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 19
+    },
+    {
+      "case_id": 18,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "FRAUD",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 6
+    },
+    {
+      "case_id": 19,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "FRAUD",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 268
+    },
+    {
+      "case_id": 20,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHWEST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 21,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 177
+    },
+    {
+      "case_id": 22,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 129
+    },
+    {
+      "case_id": 23,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 24,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 343
+    },
+    {
+      "case_id": 25,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 26,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 119
+    },
+    {
+      "case_id": 27,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 20
+    },
+    {
+      "case_id": 28,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 25
+    },
+    {
+      "case_id": 29,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 30,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 330
+    },
+    {
+      "case_id": 31,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 216
+    },
+    {
+      "case_id": 32,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 67
+    },
+    {
+      "case_id": 33,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 8
+    },
+    {
+      "case_id": 34,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "SOUTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 19
+    },
+    {
+      "case_id": 35,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 302
+    },
+    {
+      "case_id": 36,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 299
+    },
+    {
+      "case_id": 37,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 21
+    },
+    {
+      "case_id": 38,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 176
+    },
+    {
+      "case_id": 39,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 58
+    },
+    {
+      "case_id": 40,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 76
+    },
+    {
+      "case_id": 41,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 218
+    },
+    {
+      "case_id": 42,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 137
+    },
+    {
+      "case_id": 43,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 44,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "EASTERN",
+      "outcome": "Not guilty",
+      "arrest_to_disposition_days": 34
+    },
+    {
+      "case_id": 45,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 46,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 166
+    },
+    {
+      "case_id": 47,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "INTIMIDATION",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 170
+    },
+    {
+      "case_id": 48,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "EASTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 16
+    },
+    {
+      "case_id": 49,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "NORTHWEST",
+      "outcome": "Not guilty",
+      "arrest_to_disposition_days": 309
+    },
+    {
+      "case_id": 50,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 78
+    },
+    {
+      "case_id": 51,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 17
+    },
+    {
+      "case_id": 52,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 106
+    },
+    {
+      "case_id": 53,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 202
+    },
+    {
+      "case_id": 54,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 95
+    },
+    {
+      "case_id": 55,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 103
+    },
+    {
+      "case_id": 56,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 104
+    },
+    {
+      "case_id": 57,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "KIDNAPPING",
+      "district": "NORTHWEST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 73
+    },
+    {
+      "case_id": 58,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 122
+    },
+    {
+      "case_id": 59,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "FRAUD",
+      "district": "NORTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 44
+    },
+    {
+      "case_id": 60,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 121
+    },
+    {
+      "case_id": 61,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 114
+    },
+    {
+      "case_id": 62,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 284
+    },
+    {
+      "case_id": 63,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 83
+    },
+    {
+      "case_id": 64,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "SOUTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 38
+    },
+    {
+      "case_id": 65,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHWEST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 66,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 26
+    },
+    {
+      "case_id": 67,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 250
+    },
+    {
+      "case_id": 68,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "CENTRAL",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 69,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 211
+    },
+    {
+      "case_id": 70,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "NORTHERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 71,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 215
+    },
+    {
+      "case_id": 72,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 202
+    },
+    {
+      "case_id": 73,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY - CARJACKING",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 204
+    },
+    {
+      "case_id": 74,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "CENTRAL",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 40
+    },
+    {
+      "case_id": 75,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 76,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "CENTRAL",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 77,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 157
+    },
+    {
+      "case_id": 78,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 79,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 16
+    },
+    {
+      "case_id": 80,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 63
+    },
+    {
+      "case_id": 81,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 82,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 15
+    },
+    {
+      "case_id": 83,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 208
+    },
+    {
+      "case_id": 84,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 7
+    },
+    {
+      "case_id": 85,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 103
+    },
+    {
+      "case_id": 86,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty",
+      "arrest_to_disposition_days": 70
+    },
+    {
+      "case_id": 87,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "SOUTHEAST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 88,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 43
+    },
+    {
+      "case_id": 89,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 139
+    },
+    {
+      "case_id": 90,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHEAST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 38
+    },
+    {
+      "case_id": 91,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 337
+    },
+    {
+      "case_id": 92,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 15
+    },
+    {
+      "case_id": 93,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 77
+    },
+    {
+      "case_id": 94,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 95,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHEAST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 34
+    },
+    {
+      "case_id": 96,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "FRAUD",
+      "district": "NORTHEAST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 97,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 146
+    },
+    {
+      "case_id": 98,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 99,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 100,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHWEST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 101,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHEAST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 233
+    },
+    {
+      "case_id": 102,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "INTIMIDATION",
+      "district": "NORTHWEST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 103,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "CENTRAL",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 104,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 62
+    },
+    {
+      "case_id": 105,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 62
+    },
+    {
+      "case_id": 106,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "SOUTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 340
+    },
+    {
+      "case_id": 107,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 11
+    },
+    {
+      "case_id": 108,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 30
+    },
+    {
+      "case_id": 109,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 66
+    },
+    {
+      "case_id": 110,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 147
+    },
+    {
+      "case_id": 111,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 17
+    },
+    {
+      "case_id": 112,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 113,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 3
+    },
+    {
+      "case_id": 114,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHERN",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 198
+    },
+    {
+      "case_id": 115,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY - CARJACKING",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 50
+    },
+    {
+      "case_id": 116,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 117,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 221
+    },
+    {
+      "case_id": 118,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 129
+    },
+    {
+      "case_id": 119,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 120,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "SOUTHWEST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 194
+    },
+    {
+      "case_id": 121,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 64
+    },
+    {
+      "case_id": 122,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 16
+    },
+    {
+      "case_id": 123,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 68
+    },
+    {
+      "case_id": 124,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "NORTHERN",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 76
+    },
+    {
+      "case_id": 125,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 65
+    },
+    {
+      "case_id": 126,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "WESTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 189
+    },
+    {
+      "case_id": 127,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 140
+    },
+    {
+      "case_id": 128,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 237
+    },
+    {
+      "case_id": 129,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 317
+    },
+    {
+      "case_id": 130,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 162
+    },
+    {
+      "case_id": 131,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 172
+    },
+    {
+      "case_id": 132,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "SOUTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 307
+    },
+    {
+      "case_id": 133,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 299
+    },
+    {
+      "case_id": 134,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 50
+    },
+    {
+      "case_id": 135,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "NORTHWEST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 136,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "SOUTHWEST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 137,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "EASTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 89
+    },
+    {
+      "case_id": 138,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 17
+    },
+    {
+      "case_id": 139,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 268
+    },
+    {
+      "case_id": 140,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 109
+    },
+    {
+      "case_id": 141,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "FRAUD",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 140
+    },
+    {
+      "case_id": 142,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 75
+    },
+    {
+      "case_id": 143,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 141
+    },
+    {
+      "case_id": 144,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 127
+    },
+    {
+      "case_id": 145,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 21
+    },
+    {
+      "case_id": 146,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 70
+    },
+    {
+      "case_id": 147,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 9
+    },
+    {
+      "case_id": 148,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 26
+    },
+    {
+      "case_id": 149,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "RAPE",
+      "district": "NORTHEAST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 59
+    },
+    {
+      "case_id": 150,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "NORTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 78
+    },
+    {
+      "case_id": 151,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 313
+    },
+    {
+      "case_id": 152,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "EASTERN",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 159
+    },
+    {
+      "case_id": 153,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 13
+    },
+    {
+      "case_id": 154,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 19
+    },
+    {
+      "case_id": 155,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "EASTERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 156,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "CENTRAL",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 18
+    },
+    {
+      "case_id": 157,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "CENTRAL",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 163
+    },
+    {
+      "case_id": 158,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 151
+    },
+    {
+      "case_id": 159,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "CENTRAL",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 83
+    },
+    {
+      "case_id": 160,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "SOUTHERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 161,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 47
+    },
+    {
+      "case_id": 162,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "EASTERN",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 174
+    },
+    {
+      "case_id": 163,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 17
+    },
+    {
+      "case_id": 164,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 76
+    },
+    {
+      "case_id": 165,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHWEST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 20
+    },
+    {
+      "case_id": 166,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 328
+    },
+    {
+      "case_id": 167,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 54
+    },
+    {
+      "case_id": 168,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 9
+    },
+    {
+      "case_id": 169,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "NORTHEAST",
+      "outcome": "Not guilty",
+      "arrest_to_disposition_days": 35
+    },
+    {
+      "case_id": 170,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 194
+    },
+    {
+      "case_id": 171,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 5
+    },
+    {
+      "case_id": 172,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 45
+    },
+    {
+      "case_id": 173,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "NORTHEAST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 298
+    },
+    {
+      "case_id": 174,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "NORTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 84
+    },
+    {
+      "case_id": 175,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "NORTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 29
+    },
+    {
+      "case_id": 176,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 158
+    },
+    {
+      "case_id": 177,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 41
+    },
+    {
+      "case_id": 178,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 152
+    },
+    {
+      "case_id": 179,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 79
+    },
+    {
+      "case_id": 180,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "INTIMIDATION",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 181
+    },
+    {
+      "case_id": 181,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 11
+    },
+    {
+      "case_id": 182,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 183,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 170
+    },
+    {
+      "case_id": 184,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 42
+    },
+    {
+      "case_id": 185,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 125
+    },
+    {
+      "case_id": 186,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 258
+    },
+    {
+      "case_id": 187,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 128
+    },
+    {
+      "case_id": 188,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 103
+    },
+    {
+      "case_id": 189,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 265
+    },
+    {
+      "case_id": 190,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 23
+    },
+    {
+      "case_id": 191,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "NORTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 161
+    },
+    {
+      "case_id": 192,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 9
+    },
+    {
+      "case_id": 193,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 5
+    },
+    {
+      "case_id": 194,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 61
+    },
+    {
+      "case_id": 195,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "INTIMIDATION",
+      "district": "WESTERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 196,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "WESTERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 33
+    },
+    {
+      "case_id": 197,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 10
+    },
+    {
+      "case_id": 198,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 135
+    },
+    {
+      "case_id": 199,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 333
+    },
+    {
+      "case_id": 200,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 365
+    },
+    {
+      "case_id": 201,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "WESTERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 202,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 42
+    },
+    {
+      "case_id": 203,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 204,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "NORTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 147
+    },
+    {
+      "case_id": 205,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 5
+    },
+    {
+      "case_id": 206,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 207,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 260
+    },
+    {
+      "case_id": 208,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 19
+    },
+    {
+      "case_id": 209,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 354
+    },
+    {
+      "case_id": 210,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 113
+    },
+    {
+      "case_id": 211,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 16
+    },
+    {
+      "case_id": 212,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHERN",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 213,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 31
+    },
+    {
+      "case_id": 214,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 151
+    },
+    {
+      "case_id": 215,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 93
+    },
+    {
+      "case_id": 216,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "NORTHWEST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 356
+    },
+    {
+      "case_id": 217,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "NORTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 82
+    },
+    {
+      "case_id": 218,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "FRAUD",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 24
+    },
+    {
+      "case_id": 219,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 59
+    },
+    {
+      "case_id": 220,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "CENTRAL",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 265
+    },
+    {
+      "case_id": 221,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 91
+    },
+    {
+      "case_id": 222,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 12
+    },
+    {
+      "case_id": 223,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 35
+    },
+    {
+      "case_id": 224,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 228
+    },
+    {
+      "case_id": 225,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 54
+    },
+    {
+      "case_id": 226,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 102
+    },
+    {
+      "case_id": 227,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 182
+    },
+    {
+      "case_id": 228,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHWEST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 267
+    },
+    {
+      "case_id": 229,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "NORTHWEST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 91
+    },
+    {
+      "case_id": 230,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "BURGLARY",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 138
+    },
+    {
+      "case_id": 231,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 23
+    },
+    {
+      "case_id": 232,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ARSON",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 5
+    },
+    {
+      "case_id": 233,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 4
+    },
+    {
+      "case_id": 234,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "SOUTHEAST",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 120
+    },
+    {
+      "case_id": 235,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 236,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 89
+    },
+    {
+      "case_id": 237,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "RAPE",
+      "district": "SOUTHWEST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 23
+    },
+    {
+      "case_id": 238,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 55
+    },
+    {
+      "case_id": 239,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 136
+    },
+    {
+      "case_id": 240,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 25
+    },
+    {
+      "case_id": 241,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "SOUTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 101
+    },
+    {
+      "case_id": 242,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "NORTHEAST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 158
+    },
+    {
+      "case_id": 243,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "NORTHWEST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 29
+    },
+    {
+      "case_id": 244,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 153
+    },
+    {
+      "case_id": 245,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 13
+    },
+    {
+      "case_id": 246,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 140
+    },
+    {
+      "case_id": 247,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 21
+    },
+    {
+      "case_id": 248,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "WESTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 68
+    },
+    {
+      "case_id": 249,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 260
+    },
+    {
+      "case_id": 250,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 15
+    },
+    {
+      "case_id": 251,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHWEST",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 5
+    },
+    {
+      "case_id": 252,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "ROBBERY",
+      "district": "EASTERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 41
+    },
+    {
+      "case_id": 253,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 249
+    },
+    {
+      "case_id": 254,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 103
+    },
+    {
+      "case_id": 255,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 22
+    },
+    {
+      "case_id": 256,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 38
+    },
+    {
+      "case_id": 257,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHERN",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 11
+    },
+    {
+      "case_id": 258,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "CENTRAL",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 268
+    },
+    {
+      "case_id": 259,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHERN",
+      "outcome": "Diversion",
+      "arrest_to_disposition_days": 122
+    },
+    {
+      "case_id": 260,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "outcome": "Guilty",
+      "arrest_to_disposition_days": 343
+    },
+    {
+      "case_id": 261,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "outcome": "Pending",
+      "arrest_to_disposition_days": null
+    },
+    {
+      "case_id": 262,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "AUTO THEFT",
+      "district": "NORTHERN",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 21
+    },
+    {
+      "case_id": 263,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHEAST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 81
+    },
+    {
+      "case_id": 264,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHWEST",
+      "outcome": "Guilty plea",
+      "arrest_to_disposition_days": 260
+    },
+    {
+      "case_id": 265,
+      "group": "background",
+      "type": "Criminal",
+      "offense": "VANDALISM",
+      "district": "CENTRAL",
+      "outcome": "Dismissed",
+      "arrest_to_disposition_days": 118
+    },
+    {
+      "case_id": 266,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 267,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 268,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 269,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 270,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 271,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 272,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 273,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 274,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 275,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 276,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 277,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 278,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 279,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 280,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 281,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 282,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 283,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 284,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 285,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 286,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 287,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 288,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 289,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 290,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 291,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 292,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 293,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 294,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 295,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 296,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 297,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 298,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 299,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 300,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 301,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 302,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 303,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 304,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 305,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 306,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 307,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 308,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 309,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 310,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 311,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 312,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 313,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 314,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 315,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 316,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 317,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 318,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 319,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 320,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 321,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 322,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 323,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 324,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 325,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 326,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 327,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 328,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 329,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 330,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 331,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 332,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 333,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 334,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 335,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 336,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 337,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 338,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 339,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 340,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 341,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 342,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 343,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 344,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 345,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 346,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 347,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 348,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 349,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 350,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 351,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 352,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 353,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 354,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 355,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 356,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 357,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 358,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 359,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 360,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 361,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 362,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 363,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 364,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 365,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 366,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 367,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 368,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 369,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 370,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 371,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 372,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 373,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 374,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 375,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 376,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 377,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 378,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 379,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 380,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 381,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 382,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 383,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 384,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 385,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 386,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 387,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 388,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 389,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 390,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 391,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 392,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Dismissed"
+    },
+    {
+      "case_id": 393,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Open"
+    },
+    {
+      "case_id": 394,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 395,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Judgment"
+    },
+    {
+      "case_id": 396,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 397,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Tort",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 398,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 399,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Real property",
+      "outcome": "Settled"
+    },
+    {
+      "case_id": 400,
+      "group": "background",
+      "type": "Civil",
+      "claim_family": "Contract",
+      "outcome": "Settled"
+    }
+  ]
+}

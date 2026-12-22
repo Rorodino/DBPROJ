@@ -1,0 +1,6 @@
+CaseNumber,SceneID,Location,EventDescription,EstimatedTime,EvidenceID,EvidenceType,EvidenceDescription,PersonPresent,PresenceSource
+SYN-2024-00001,1,CENTRAL district; fictional site 1,Disputed discharge of a firearm,2024-04-02 08:00:00,1,Weapon,Fictional weapon exhibit for scenario 1,Fictional Person00008,Alleged presence; disputed by defense
+SYN-2024-00001,1,CENTRAL district; fictional site 1,Disputed discharge of a firearm,2024-04-02 08:00:00,5,Surveillance,Fictional surveillance exhibit for scenario 1,Fictional Person00008,Alleged presence; disputed by defense
+SYN-2024-00001,1,CENTRAL district; fictional site 1,Disputed discharge of a firearm,2024-04-02 08:00:00,4,Digital,Fictional digital exhibit for scenario 1,Fictional Person00008,Alleged presence; disputed by defense
+SYN-2024-00001,1,CENTRAL district; fictional site 1,Disputed discharge of a firearm,2024-04-02 08:00:00,3,Biological,Fictional biological exhibit for scenario 1,Fictional Person00008,Alleged presence; disputed by defense
+SYN-2024-00001,2,CENTRAL district; fictional site 1 annex,Second weapon recovered after the event,2024-04-02 09:00:00,2,Weapon,Fictional weapon exhibit for scenario 1,Fictional Person00001,Recovery log

@@ -1,0 +1,3 @@
+CaseNumber,Defendant,OffenseName,VerdictType,VerdictDate,SentenceType,SentenceLength,SentencingDate
+SYN-2024-00001,Fictional Person00008,Homicide,Guilty,2024-12-09,Incarceration,20 years,2024-12-19
+SYN-2024-00001,Fictional Person00008,Unlawful weapon possession,Not guilty,2024-12-09,Incarceration,20 years,2024-12-19

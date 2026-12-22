@@ -1,0 +1,130 @@
+Question 1
+CaseNumber	Jurisdiction	AllegedOffenseDate	DefendantName	VictimName	OffenseName	Statute	CaseStatus
+SYN-2024-00001	Baltimore City	2024-04-02	Fictional Person00008	Fictional Person00009	Homicide	NULL	Closed
+SYN-2024-00001	Baltimore City	2024-04-02	Fictional Person00008	Fictional Person00009	Unlawful weapon possession	NULL	Closed
+SYN-2024-00001	Baltimore City	2024-04-02	Fictional Person00010	Fictional Person00009	Homicide	NULL	Closed
+
+Question 2
+
+
+Question 3
+Jurisdiction	OffenseCategory	AvgDaysOffenseToArrest	AvgDaysArrestToCharges	AvgDaysChargesToFinalDisposition	AvgDaysOffenseToFinalDisposition
+Baltimore City	AGG. ASSAULT	11.3939	1.0000	108.6667	120.5714
+Baltimore City	ARSON	14.0000	1.0000	4.0000	19.0000
+Baltimore City	AUTO THEFT	10.8235	1.0000	88.4444	100.8889
+
+Question 4
+PersonID	PersonName	CaseNumber	ParticipantRole
+7	Fictional Person00007	SYN-2024-00001	Defense counsel
+7	Fictional Person00007	SYN-2024-00002	Plaintiff counsel
+7	Fictional Person00007	SYN-2024-00003	Defense counsel
+
+Question 5
+CaseNumber	VictimName	InjuryType	AnatomicalLocation	InjurySeverity	SuspectedCause	ForensicSupport	FindingType	Findings	FindingDate	Examiner
+SYN-2024-00001	Fictional Person00009	Gunshot wound	Chest	Fatal	Disputed incident	Supported by examination; responsible person not determined	Fictional medical examination	Simulated observation: Gunshot wound	2024-04-02	Fictional Person00003
+SYN-2024-00001	Fictional Person00009	Abrasion	Forearm	Moderate	Disputed incident	Supported by examination; responsible person not determined	Fictional medical examination	Simulated observation: Abrasion	2024-04-02	Fictional Person00003
+
+Question 6
+CaseNumber	Plaintiff	Defendant	ClaimType	Description	ClaimStatus	CaseRelationship
+SYN-2024-00002	Fictional Person00008	Fictional Person00013	Negligence	Fictional claim arising from related incident	Judgment	Related criminal and civil proceedings
+SYN-2024-00002	Fictional Person00008	Fictional Person00013	Intentional tort	Fictional claim arising from related incident	Judgment	Related criminal and civil proceedings
+SYN-2024-00002	Fictional Person00014	Fictional Person00015	Negligence	Fictional claim arising from related incident	Judgment	Related criminal and civil proceedings
+
+Question 7
+CaseNumber	SceneID	Location	EventDescription	EstimatedTime	EvidenceID	EvidenceType	EvidenceDescription	PersonPresent	PresenceSource
+SYN-2024-00001	1	CENTRAL district; fictional site 1	Disputed discharge of a firearm	2024-04-02 08:00:00	1	Weapon	Fictional weapon exhibit for scenario 1	Fictional Person00008	Alleged presence; disputed by defense
+SYN-2024-00001	1	CENTRAL district; fictional site 1	Disputed discharge of a firearm	2024-04-02 08:00:00	5	Surveillance	Fictional surveillance exhibit for scenario 1	Fictional Person00008	Alleged presence; disputed by defense
+SYN-2024-00001	1	CENTRAL district; fictional site 1	Disputed discharge of a firearm	2024-04-02 08:00:00	4	Digital	Fictional digital exhibit for scenario 1	Fictional Person00008	Alleged presence; disputed by defense
+
+Question 8
+CaseNumber	EvidenceID	WeaponType	CollectionLocation	ExamType	Findings	Conclusion	UsageType	ConnectionToCase
+SYN-2024-00001	1	Pistol	CENTRAL district; fictional site 1	Ballistics	Fictional examination: observations limited by sample quality	Marks consistent with recovered cartridge; location cannot be inferred	Scenario exhibit	Submitted to evaluate the disputed event; not proof of guilt
+SYN-2024-00001	1	Pistol	CENTRAL district; fictional site 1	Ballistics review	Fictional examination: observations limited by sample quality	Marks are insufficient to associate a specific weapon	Scenario exhibit	Submitted to evaluate the disputed event; not proof of guilt
+SYN-2024-00001	2	Pistol	CENTRAL district; fictional site 1 annex	Ballistics	Fictional examination: observations limited by sample quality	Marks consistent with recovered cartridge; location cannot be inferred	Scenario exhibit	Submitted to evaluate the disputed event; not proof of guilt
+
+Question 9
+CaseNumber	IncidentType	EvidenceID	SampleType	Substance	Concentration	Unit	ToxicologyFindings	ExaminationFindings	ExaminerConclusion
+SYN-2024-00003	Suspected poisoning	6	Blood	Fictional toxicant T	12.5000	mg/L	Simulated assay; no clinical interpretation	Fictional examination: observations limited by sample quality	Fictional assay detected the listed substance; administration is not established
+
+Question 10
+EvidenceID	EvidenceType	ExamType	LabName	Examiner	ExamDate	Findings	Conclusion
+1	Weapon	Ballistics	Fictional Public Forensic Laboratory	Fictional Person00003	2024-04-06	Fictional examination: observations limited by sample quality	Marks consistent with recovered cartridge; location cannot be inferred
+1	Weapon	Ballistics review	Fictional Independent Laboratory	Fictional Person00004	2024-04-09	Fictional examination: observations limited by sample quality	Marks are insufficient to associate a specific weapon
+7	Surveillance	Video review	Fictional Public Forensic Laboratory	Fictional Person00003	2024-05-14	Fictional examination: observations limited by sample quality	Limited support for the reported event; no individual identification
+
+Question 11
+EvidenceID	CustodyID	FromPersonID	ToPersonID	TransferTime	TransferReason	DocumentationStatus	HoursSincePreviousTransfer
+1	2	NULL	3	2024-04-05 12:00:00	Laboratory transfer	Missing signature	74
+
+Question 12
+PersonID	Examiner	ExaminationCount	InvestigationCount	ExaminationTypes	TestimonyCourts
+3	Fictional Person00003	299	174	Ballistics, Biology, Digital authentication, Digital authentication review, Document examination, Document examination review, Toxicology, Video review, Video review review	Fictional Baltimore Circuit Trial Court, Fictional Baltimore District Trial Court
+
+Question 13
+CaseNumber	ConflictID	EventDescription	Witness1	Statement1	Date1	Witness2	Statement2	Date2	ConflictDescription
+SYN-2024-00001	1	Disputed discharge of a firearm	Fictional Person00011	I saw the discharge beside the entrance.	2024-04-03	Fictional Person00012	I saw the discharge in the alley, not beside the entrance.	2024-04-03	Witnesses place the discharge at different locations
+
+Question 14
+CaseNumber	EvidenceID	ProsecutionExpert	ProsecutionConclusion	DefenseExpert	DefenseConclusion
+SYN-2024-00001	1	Fictional Person00003	Marks support association with recovered cartridge	Fictional Person00004	Marks are insufficient for association
+
+Question 15
+CaseNumber	FootageID	CameraLocation	RecordingStart	RecordingEnd	IdentifiedPerson	AppearanceTime	AppearanceDescription	RecordingDescription
+SYN-2024-00001	1	CENTRAL district; fictional site 1	2024-04-02 06:00:00	2024-04-02 09:00:00	Fictional Person00008	2024-04-02 07:00:00	Figure attributed to fictional defendant; attribution disputed	Fictional recording of arrivals; identity disputed
+SYN-2024-00006	2	WESTERN district; fictional site 6	2024-05-13 06:00:00	2024-05-13 09:00:00	Fictional Person00023	2024-05-13 07:00:00	Figure attributed to fictional defendant; attribution disputed	Fictional recording of arrivals; identity disputed
+SYN-2024-00011	3	SOUTHERN district; fictional site 11	2024-05-18 06:00:00	2024-05-18 09:00:00	Fictional Person00035	2024-05-18 07:00:00	Figure attributed to fictional defendant; attribution disputed	Fictional recording of arrivals; identity disputed
+
+Question 16
+CaseNumber	CommunicationType	CommunicationTime	Sender	Receiver	Content	RelevantAllegations	AdmissibilityStatus	ExclusionReason
+SYN-2024-00001	Text message	2024-04-02 07:00:00	Fictional Person00008	Fictional Person00009	Fictional message: meet at site 1 to discuss the matter.	Submitted to evaluate the disputed event; not proof of guilt	Excluded	Export provenance not established
+SYN-2024-00011	Text message	2024-05-18 07:00:00	Fictional Person00035	Fictional Person00036	Fictional message: meet at site 11 to discuss the matter.	Submitted to evaluate the disputed event; not proof of guilt	Admitted	NULL
+SYN-2024-00012	Text message	2024-01-03 06:00:00	Fictional Person00037	Fictional Person00038	Fictional message: meet at site 12 to discuss the matter.	Submitted to evaluate the disputed event; not proof of guilt	Admitted	NULL
+
+Question 17
+CaseNumber	EvidenceID	DigitalType	AuthenticationStatus	IntegrityConcern	ChallengeReason	MotionType	AllegedDefect	ExamType	Findings	Conclusion	Ruling	RulingScope	AdmissibilityStatus
+SYN-2024-00001	4	Message export	Disputed	Metadata inconsistent	Export provenance incomplete	Motion to suppress evidence	Authenticity and integrity of export provenance disputed	Digital authentication	Fictional examination: observations limited by sample quality	Limited support for the reported event; no individual identification	Granted	In part	Excluded
+
+Question 18
+CaseNumber	MotionID	MovingParty	MovingPartyRole	EvidenceID	ChallengedEvidence	LegalBasis	FilingDate	Ruling	RulingScope	RulingDate
+SYN-2024-00001	1	Fictional Person00008	Defendant	4	Fictional digital exhibit for scenario 1	Authenticity and integrity of export provenance disputed	2024-04-24	Granted	In part	2024-08-12
+
+Question 19
+CaseNumber	MotionType	SupportingAllegations	FilingDate	HearingDate	HearingOutcome	FinalDecision	RulingDate
+SYN-2024-00002	Preliminary injunction	Preserve disputed property and prevent ongoing interference	2025-01-13	2025-01-28	Limited preservation order entered	Granted	2025-01-28
+
+Question 20
+CaseNumber	OriginalCourt	OriginalJudgment	OriginalDispositionDate	AppealFilingDate	Grounds	IssuesReviewed	AppellateCourt	Decision	DecisionDate	OriginalCaseStatus
+SYN-2024-00001	Fictional Baltimore Circuit Trial Court	Mixed verdicts	2024-12-09	2025-01-03	Fictional challenge to evidentiary ruling	Admissibility and effect on judgment	Fictional Maryland Appellate Court	Modified	2025-06-07	Closed
+SYN-2024-00002	Fictional Baltimore Circuit Trial Court	Judgment	2025-06-13	2025-07-08	Fictional challenge to evidentiary ruling	Admissibility and effect on judgment	Fictional Maryland Appellate Court	Reversed	2025-12-10	Closed
+
+Question 21
+CaseNumber	Defendant	OffenseName	VerdictType	VerdictDate	SentenceType	SentenceLength	SentencingDate
+SYN-2024-00001	Fictional Person00008	Homicide	Guilty	2024-12-09	Incarceration	20 years	2024-12-19
+SYN-2024-00001	Fictional Person00008	Unlawful weapon possession	Not guilty	2024-12-09	Incarceration	20 years	2024-12-19
+
+Question 22
+CaseNumber	ClaimID	ClaimType	DamageType	AmountRequested	AmountAwarded	PercentageDifference
+SYN-2024-00002	1	Negligence	Compensatory	95000.00	75607.72	-20.41
+SYN-2024-00002	2	Intentional tort	Compensatory	19000.00	8193.35	-56.88
+SYN-2024-00002	3	Negligence	Compensatory	6000.00	2868.50	-52.19
+
+Question 23
+CaseNumber	IncidentID	Defendant	OffenseName	ChargeStatus	VerdictType	EvidenceID	UsageType	EvidenceUsage
+SYN-2024-00001	1	Fictional Person00008	Homicide	Guilty	Guilty	1	Scenario exhibit	Submitted to evaluate the disputed event; not proof of guilt
+SYN-2024-00001	1	Fictional Person00008	Homicide	Guilty	Guilty	3	Scenario exhibit	Submitted to evaluate the disputed event; not proof of guilt
+SYN-2024-00001	1	Fictional Person00008	Homicide	Guilty	Guilty	5	Scenario exhibit	Submitted to evaluate the disputed event; not proof of guilt
+
+Question 24
+LabName	Examiner	ExclusionReason	ExclusionCount
+Fictional Public Forensic Laboratory	Fictional Person00003	Export provenance not established	1
+
+Question 25
+CaseNumber	EvidenceID	WeaponType	BallisticFindings	BallisticConclusion	Witness	StatementText	StatementDate
+SYN-2024-00001	1	Pistol	Fictional examination: observations limited by sample quality	Marks consistent with recovered cartridge; location cannot be inferred	Fictional Person00011	I saw the discharge beside the entrance.	2024-04-03
+SYN-2024-00001	1	Pistol	Fictional examination: observations limited by sample quality	Marks consistent with recovered cartridge; location cannot be inferred	Fictional Person00012	I saw the discharge in the alley, not beside the entrance.	2024-04-03
+SYN-2024-00001	1	Pistol	Fictional examination: observations limited by sample quality	Marks are insufficient to associate a specific weapon	Fictional Person00011	I saw the discharge beside the entrance.	2024-04-03
+
+Question 26
+EvidenceID	IncidentID	CaseNumber	CaseType	UsageType	EvidenceUse	AppealID	AppealGrounds	AppealDecision
+1	1	SYN-2024-00001	Criminal	Scenario exhibit	Submitted to evaluate the disputed event; not proof of guilt	1	Fictional challenge to evidentiary ruling	Modified
+1	1	SYN-2024-00002	Civil	Related civil exhibit	Reused to evaluate circumstances of related incident	2	Fictional challenge to evidentiary ruling	Reversed

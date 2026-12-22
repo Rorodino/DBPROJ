@@ -1,0 +1,122 @@
+{
+  "seed": 4152026,
+  "demonstration_case_ids": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ],
+  "background_case_ids": {
+    "first": 6,
+    "last": 400
+  },
+  "cases": [
+    {
+      "case_id": 1,
+      "name": "Homicide with disputed evidence and mixed outcomes",
+      "query_numbers": [
+        1,
+        3,
+        4,
+        5,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        23,
+        24,
+        25,
+        26
+      ],
+      "expected": "Positive results; two scenes, two weapons, two injuries, conflicting statements, disputed digital export excluded, mixed verdicts for first defendant, dismissal for co-defendant.",
+      "evidence_ids": [
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "person_id": 8
+    },
+    {
+      "case_id": 2,
+      "name": "Related civil action",
+      "query_numbers": [
+        2,
+        4,
+        6,
+        19,
+        20,
+        22,
+        26
+      ],
+      "expected": "Three claims, two plaintiffs and two defendants; same plaintiff has two causes. Q2 returns claims for the plaintiff with multiple distinct causes. Other listed queries positive.",
+      "shared_evidence_id": 1
+    },
+    {
+      "case_id": 3,
+      "name": "Suspected poisoning",
+      "query_numbers": [
+        9,
+        12
+      ],
+      "expected": "Blood toxicology result; same public examiner also examined case 1 evidence."
+    },
+    {
+      "case_id": 4,
+      "name": "Ordinary dismissed criminal control",
+      "query_numbers": [
+        1,
+        5,
+        7,
+        8,
+        9,
+        10,
+        11,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        21,
+        23,
+        25,
+        26
+      ],
+      "expected": "No matching records attributable to this case for listed queries; no forensic exhibits, conflicts, motions, appeal or verdict."
+    },
+    {
+      "case_id": 5,
+      "name": "Single-claim civil control",
+      "query_numbers": [
+        2,
+        6,
+        19,
+        20,
+        22,
+        26
+      ],
+      "expected": "No matching results for listed queries; one plaintiff and defendant, one claim, requested equals awarded, no appeal or motion."
+    }
+  ],
+  "query_notes": {
+    "2": "Qualifies plaintiffs within each case by multiple distinct ClaimType values.",
+    "3": "Aggregated by offense and jurisdiction, not case.",
+    "10": "Evidence-level output; use case 1 evidence IDs.",
+    "11": "Evidence-level output; only first weapon has intentional custody irregularity.",
+    "12": "Examiner-level aggregation, not case-level output.",
+    "24": "Lab/examiner aggregation, not case-level output; excluded export has an examination."
+  }
+}

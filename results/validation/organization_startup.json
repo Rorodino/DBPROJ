@@ -1,0 +1,5 @@
+{
+  "http_status": 200,
+  "health": "ok",
+  "command": "python -m streamlit run app.py --server.headless=true --server.address=127.0.0.1 --server.port=18517 --browser.gatherUsageStats=false"
+}

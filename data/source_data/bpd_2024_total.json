@@ -1,0 +1,6 @@
+{
+  "url": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/NIBRS_GroupA_Crime_Data/FeatureServer/0/query?f=json&where=CrimeDateTime+%3E%3D+TIMESTAMP+%272024-01-01+00%3A00%3A00%27+AND+CrimeDateTime+%3C+TIMESTAMP+%272025-01-01+00%3A00%3A00%27&returnCountOnly=true",
+  "response": {
+    "count": 58066
+  }
+}

@@ -1,0 +1,51 @@
+variable,category,source_population,source_weight,source_percent,background_count,background_denominator,background_percent,difference_percentage_points
+offense,AGG. ASSAULT,BPD 2024 records (not unique incidents),5431,9.3531,33,260,12.6923,3.3392
+offense,ANIMAL CRUELTY,BPD 2024 records (not unique incidents),10,0.0172,0,260,0.0,-0.0172
+offense,ARSON,BPD 2024 records (not unique incidents),125,0.2153,1,260,0.3846,0.1693
+offense,AUTO THEFT,BPD 2024 records (not unique incidents),6105,10.5139,17,260,6.5385,-3.9754
+offense,BURGLARY,BPD 2024 records (not unique incidents),3336,5.7452,15,260,5.7692,0.024
+offense,COMMON ASSAULT,BPD 2024 records (not unique incidents),9981,17.1891,50,260,19.2308,2.0417
+offense,DRUG/NARCOTIC VIOLATIONS,BPD 2024 records (not unique incidents),6,0.0103,0,260,0.0,-0.0103
+offense,EXTORTION,BPD 2024 records (not unique incidents),45,0.0775,0,260,0.0,-0.0775
+offense,FRAUD,BPD 2024 records (not unique incidents),2336,4.023,6,260,2.3077,-1.7153
+offense,HOMICIDE,BPD 2024 records (not unique incidents),196,0.3375,0,260,0.0,-0.3375
+offense,HUMAN TRAFFICKING,BPD 2024 records (not unique incidents),9,0.0155,0,260,0.0,-0.0155
+offense,INTIMIDATION,BPD 2024 records (not unique incidents),1429,2.461,4,260,1.5385,-0.9225
+offense,KIDNAPPING,BPD 2024 records (not unique incidents),54,0.093,1,260,0.3846,0.2916
+offense,LARCENY,BPD 2024 records (not unique incidents),5788,9.968,31,260,11.9231,1.9551
+offense,LARCENY FROM AUTO,BPD 2024 records (not unique incidents),3925,6.7595,26,260,10.0,3.2405
+offense,LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES,BPD 2024 records (not unique incidents),1958,3.372,4,260,1.5385,-1.8336
+offense,PORNOGRAPHY,BPD 2024 records (not unique incidents),31,0.0534,0,260,0.0,-0.0534
+offense,RAPE,BPD 2024 records (not unique incidents),372,0.6407,2,260,0.7692,0.1286
+offense,ROBBERY,BPD 2024 records (not unique incidents),3256,5.6074,17,260,6.5385,0.931
+offense,ROBBERY - CARJACKING,BPD 2024 records (not unique incidents),501,0.8628,2,260,0.7692,-0.0936
+offense,ROBBERY - COMMERCIAL,BPD 2024 records (not unique incidents),527,0.9076,3,260,1.1538,0.2463
+offense,SEX OFFENSES,BPD 2024 records (not unique incidents),231,0.3978,0,260,0.0,-0.3978
+offense,SHOPLIFTING,BPD 2024 records (not unique incidents),3751,6.4599,14,260,5.3846,-1.0753
+offense,STOLEN PROPERTY,BPD 2024 records (not unique incidents),51,0.0878,0,260,0.0,-0.0878
+offense,VANDALISM,BPD 2024 records (not unique incidents),8596,14.8038,34,260,13.0769,-1.7269
+offense,WEAPON VIOLATIONS,BPD 2024 records (not unique incidents),16,0.0276,0,260,0.0,-0.0276
+district,CENTRAL,BPD 2024 records (not unique incidents),8670,14.9313,39,260,15.0,0.0687
+district,EASTERN,BPD 2024 records (not unique incidents),5502,9.4754,29,260,11.1538,1.6784
+district,NORTHEAST,BPD 2024 records (not unique incidents),6547,11.2751,31,260,11.9231,0.648
+district,NORTHERN,BPD 2024 records (not unique incidents),6277,10.8101,24,260,9.2308,-1.5793
+district,NORTHWEST,BPD 2024 records (not unique incidents),5490,9.4548,25,260,9.6154,0.1606
+district,OUT OF JURISDICTION,BPD 2024 records (not unique incidents),1,0.0017,0,260,0.0,-0.0017
+district,SOUTHEAST,BPD 2024 records (not unique incidents),7793,13.4209,40,260,15.3846,1.9637
+district,SOUTHERN,BPD 2024 records (not unique incidents),6759,11.6402,27,260,10.3846,-1.2556
+district,SOUTHWEST,BPD 2024 records (not unique incidents),5346,9.2068,23,260,8.8462,-0.3606
+district,Unknown,BPD 2024 records (not unique incidents),6,0.0103,0,260,0.0,-0.0103
+district,WESTERN,BPD 2024 records (not unique incidents),5675,9.7734,22,260,8.4615,-1.3118
+closed_criminal_outcome,Convicted,SCPS 2009 adjudicated felony defendants; rounded weights normalized,66,65.3465,148,224,66.0714,0.7249
+closed_criminal_outcome,Dismissed,SCPS 2009 adjudicated felony defendants; rounded weights normalized,25,24.7525,52,224,23.2143,-1.5382
+closed_criminal_outcome,Diversion,SCPS 2009 adjudicated felony defendants; rounded weights normalized,9,8.9109,21,224,9.375,0.4641
+closed_criminal_outcome,Not guilty,SCPS 2009 adjudicated felony defendants; rounded weights normalized,1,0.9901,3,224,1.3393,0.3492
+arrest_to_adjudication_days,181-365,"SCPS 2009 felony defendants; pending is study follow-up censoring, adapted to scenario status",18,18.0,52,260,20.0,2.0
+arrest_to_adjudication_days,3-7,"SCPS 2009 felony defendants; pending is study follow-up censoring, adapted to scenario status",5,5.0,10,260,3.8462,-1.1538
+arrest_to_adjudication_days,31-90,"SCPS 2009 felony defendants; pending is study follow-up censoring, adapted to scenario status",24,24.0,57,260,21.9231,-2.0769
+arrest_to_adjudication_days,8-30,"SCPS 2009 felony defendants; pending is study follow-up censoring, adapted to scenario status",16,16.0,47,260,18.0769,2.0769
+arrest_to_adjudication_days,91-180,"SCPS 2009 felony defendants; pending is study follow-up censoring, adapted to scenario status",22,22.0,58,260,22.3077,0.3077
+arrest_to_adjudication_days,Pending,"SCPS 2009 felony defendants; pending is study follow-up censoring, adapted to scenario status",15,15.0,36,260,13.8462,-1.1538
+civil_judgment_family,Contract,CJSSC 2005 completed general civil trials only,33,33.0,6,20,30.0,-3.0
+civil_judgment_family,Real property,CJSSC 2005 completed general civil trials only,6,6.0,2,20,10.0,4.0
+civil_judgment_family,Tort,CJSSC 2005 completed general civil trials only,61,61.0,12,20,60.0,-1.0

@@ -10,7 +10,7 @@ JOIN Incidents i ON ci.IncidentID = i.IncidentID
 JOIN Charges ch ON c.CaseID = ch.CaseID
 JOIN CaseParticipants d ON ch.DefendantID = d.ParticipantID
 JOIN People dp ON d.PersonID = dp.PersonID
-LEFT JOIN CaseParticipants v ON c.CaseID = v.CaseID AND v.Role = 'Victim'
+LEFT JOIN CaseParticipants v ON c.CaseID = v.CaseID AND v.ParticipantRole = 'Victim'
 LEFT JOIN People vp ON v.PersonID = vp.PersonID
 WHERE c.CaseType = 'Criminal'
   AND (LOWER(i.IncidentType) LIKE '%homicide%' OR LOWER(ch.OffenseName) LIKE '%homicide%' OR LOWER(ch.OffenseName) LIKE '%murder%');
@@ -27,14 +27,18 @@ JOIN CaseParticipants dc ON cl.DefendantID = dc.ParticipantID
 JOIN People d ON dc.PersonID = d.PersonID
 LEFT JOIN Damages dmg ON cl.ClaimID = dmg.ClaimID
 WHERE c.CaseType = 'Civil'
-  AND cl.CaseID IN (SELECT CaseID FROM CivilClaims GROUP BY CaseID HAVING COUNT(*) > 1)
+  AND (cl.CaseID, cl.PlaintiffID) IN (
+      SELECT CaseID, PlaintiffID FROM CivilClaims
+      GROUP BY CaseID, PlaintiffID HAVING COUNT(DISTINCT ClaimType) > 1
+  )
 ORDER BY c.CaseNumber, cl.ClaimID;
 
 -- Question 3
-SELECT ct.Jurisdiction, ch.OffenseName,
-       AVG(DATEDIFF(ch.ChargeDate, i.IncidentDate)) AS AvgDaysOffenseToCharges,
-       AVG(DATEDIFF(v.VerdictDate, ch.ChargeDate)) AS AvgDaysChargesToVerdict,
-       AVG(DATEDIFF(v.VerdictDate, i.IncidentDate)) AS AvgDaysOffenseToVerdict
+SELECT ct.Jurisdiction, ch.OffenseCategory,
+       AVG(DATEDIFF(ch.ArrestDate, i.IncidentDate)) AS AvgDaysOffenseToArrest,
+       AVG(DATEDIFF(ch.ChargeDate, ch.ArrestDate)) AS AvgDaysArrestToCharges,
+       AVG(DATEDIFF(v.VerdictDate, ch.ChargeDate)) AS AvgDaysChargesToFinalDisposition,
+       AVG(DATEDIFF(v.VerdictDate, i.IncidentDate)) AS AvgDaysOffenseToFinalDisposition
 FROM Cases c
 JOIN Courts ct ON c.CourtID = ct.CourtID
 JOIN CaseIncidents ci ON c.CaseID = ci.CaseID
@@ -42,26 +46,28 @@ JOIN Incidents i ON ci.IncidentID = i.IncidentID
 JOIN Charges ch ON c.CaseID = ch.CaseID
 LEFT JOIN Verdicts v ON ch.ChargeID = v.ChargeID
 WHERE c.CaseType = 'Criminal'
-GROUP BY ct.Jurisdiction, ch.OffenseName;
+GROUP BY ct.Jurisdiction, ch.OffenseCategory;
 
 -- Question 4
 SELECT p.PersonID, CONCAT(p.FirstName, ' ', p.LastName) AS PersonName,
-       c.CaseNumber, cp.Role
+       c.CaseNumber, cp.ParticipantRole
 FROM People p
 JOIN CaseParticipants cp ON p.PersonID = cp.PersonID
 JOIN Cases c ON cp.CaseID = c.CaseID
 WHERE p.PersonID IN (
     SELECT PersonID FROM CaseParticipants
-    GROUP BY PersonID HAVING COUNT(DISTINCT Role) > 1
+    GROUP BY PersonID HAVING COUNT(DISTINCT ParticipantRole) > 1
 )
 ORDER BY p.PersonID, c.CaseNumber;
 
 -- Question 5
 SELECT c.CaseNumber, CONCAT(p.FirstName, ' ', p.LastName) AS VictimName,
+       mf.InjuryType, mf.AnatomicalLocation, mf.InjurySeverity,
+       mf.SuspectedCause, mf.ForensicSupport,
        mf.FindingType, mf.Findings, mf.FindingDate,
        CONCAT(ex.FirstName, ' ', ex.LastName) AS Examiner
 FROM Cases c
-JOIN CaseParticipants cp ON c.CaseID = cp.CaseID AND cp.Role = 'Victim'
+JOIN CaseParticipants cp ON c.CaseID = cp.CaseID AND cp.ParticipantRole = 'Victim'
 JOIN People p ON cp.PersonID = p.PersonID
 JOIN MedicalFindings mf ON mf.CaseID = c.CaseID AND mf.PersonID = p.PersonID
 JOIN People ex ON mf.ExaminerID = ex.PersonID
@@ -81,7 +87,8 @@ JOIN CaseParticipants pc ON cl.PlaintiffID = pc.ParticipantID
 JOIN People p ON pc.PersonID = p.PersonID
 JOIN CaseParticipants dc ON cl.DefendantID = dc.ParticipantID
 JOIN People d ON dc.PersonID = d.PersonID
-LEFT JOIN RelatedCases rc ON c.CaseID = rc.CaseID1
+LEFT JOIN RelatedCases rc
+  ON c.CaseID = rc.CaseID1 OR c.CaseID = rc.CaseID2
 WHERE c.CaseType = 'Civil'
   AND (SELECT COUNT(DISTINCT PlaintiffID) FROM CivilClaims WHERE CaseID = c.CaseID) > 1
   AND (SELECT COUNT(DISTINCT DefendantID) FROM CivilClaims WHERE CaseID = c.CaseID) > 1;
@@ -114,7 +121,8 @@ LEFT JOIN ForensicExaminations fe ON e.EvidenceID = fe.EvidenceID
 LEFT JOIN EvidenceUsage eu ON eu.EvidenceID = e.EvidenceID AND eu.CaseID = c.CaseID
 WHERE c.CaseType = 'Criminal'
   AND (SELECT COUNT(*) FROM Evidence e2 JOIN Weapons w2 ON e2.EvidenceID = w2.EvidenceID
-       WHERE e2.IncidentID = ci.IncidentID) > 1
+       JOIN CaseIncidents ci2 ON ci2.IncidentID = e2.IncidentID
+       WHERE ci2.CaseID = c.CaseID) > 1
 ORDER BY c.CaseNumber, e.EvidenceID;
 
 -- Question 9
@@ -192,7 +200,8 @@ JOIN Cases c ON s1.CaseID = c.CaseID AND s2.CaseID = c.CaseID
 JOIN People p1 ON s1.PersonID = p1.PersonID
 JOIN People p2 ON s2.PersonID = p2.PersonID
 LEFT JOIN IncidentEvents ie ON s1.EventID = ie.EventID
-WHERE c.CaseType = 'Criminal' AND s1.EventID = s2.EventID;
+WHERE c.CaseType = 'Criminal' AND s1.EventID = s2.EventID
+  AND s1.PersonID <> s2.PersonID;
 
 -- Question 14
 SELECT c.CaseNumber, e.EvidenceID,
@@ -243,9 +252,10 @@ ORDER BY c.CaseNumber, cm.CommunicationTime;
 
 -- Question 17
 SELECT c.CaseNumber, e.EvidenceID, de.DigitalType,
+       de.AuthenticationStatus, de.IntegrityConcern, de.ChallengeReason,
        m.MotionType, m.LegalBasis AS AllegedDefect,
        fe.ExamType, fe.Findings, fe.Conclusion,
-       m.Ruling, ea.Status AS AdmissibilityStatus
+       m.Ruling, m.RulingScope, ea.Status AS AdmissibilityStatus
 FROM Cases c
 JOIN Motions m ON c.CaseID = m.CaseID
 JOIN MotionEvidence me ON m.MotionID = me.MotionID
@@ -259,9 +269,9 @@ WHERE LOWER(m.LegalBasis) LIKE '%authentic%'
 
 -- Question 18
 SELECT c.CaseNumber, m.MotionID,
-       CONCAT(p.FirstName, ' ', p.LastName) AS MovingParty, cp.Role AS MovingPartyRole,
+       CONCAT(p.FirstName, ' ', p.LastName) AS MovingParty, cp.ParticipantRole AS MovingPartyRole,
        e.EvidenceID, e.Description AS ChallengedEvidence,
-       m.LegalBasis, m.FilingDate, m.Ruling, m.RulingDate
+       m.LegalBasis, m.FilingDate, m.Ruling, m.RulingScope, m.RulingDate
 FROM Motions m
 JOIN Cases c ON m.CaseID = c.CaseID
 JOIN CaseParticipants cp ON m.FiledBy = cp.ParticipantID
@@ -283,7 +293,8 @@ WHERE c.CaseType = 'Civil'
 
 -- Question 20
 SELECT c.CaseNumber, ct.CourtName AS OriginalCourt,
-       a.FilingDate AS AppealFilingDate, a.Grounds,
+       c.FinalDisposition AS OriginalJudgment, c.DispositionDate AS OriginalDispositionDate,
+       a.FilingDate AS AppealFilingDate, a.Grounds, a.IssuesReviewed,
        act.CourtName AS AppellateCourt, a.Decision, a.DecisionDate,
        c.CaseStatus AS OriginalCaseStatus
 FROM Appeals a
@@ -338,6 +349,8 @@ JOIN CaseParticipants cp ON ch.DefendantID = cp.ParticipantID
 JOIN People p ON cp.PersonID = p.PersonID
 LEFT JOIN Verdicts v ON ch.ChargeID = v.ChargeID
 LEFT JOIN EvidenceUsage eu ON eu.CaseID = c.CaseID
+   AND (eu.DefendantID IS NULL OR eu.DefendantID = ch.DefendantID)
+   AND (eu.ChargeID IS NULL OR eu.ChargeID = ch.ChargeID)
 LEFT JOIN Evidence e ON eu.EvidenceID = e.EvidenceID AND e.IncidentID = i.IncidentID
 WHERE c.CaseType = 'Criminal'
   AND EXISTS (

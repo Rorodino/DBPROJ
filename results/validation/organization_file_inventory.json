@@ -1,0 +1,373 @@
+[
+  {
+    "original_path": "validate_queries.py",
+    "final_path": "scripts/validate_queries.py",
+    "sha256_before": "c22e87b81ad55ad940ffa2e22f7cc7bf4ee20e755da3137ea373ea0b02a3c7ae",
+    "sha256_after": "6a69b87543d55cda058d4be6ac5cb267434e125bcb6ded548dbd0964f3276481",
+    "unchanged": false
+  },
+  {
+    "original_path": "query_smoke_samples.tsv",
+    "final_path": "results/validation/query_smoke_samples.tsv",
+    "sha256_before": "b961f9c913ae591c8f1fe5bfd31f84626a14eedbc66c33358472b879b52b4c89",
+    "sha256_after": "b961f9c913ae591c8f1fe5bfd31f84626a14eedbc66c33358472b879b52b4c89",
+    "unchanged": true
+  },
+  {
+    "original_path": "population_verification.json",
+    "final_path": "results/validation/population_verification.json",
+    "sha256_before": "1e716e4ea91226267c7c08f24ac04b9f4075fe5360a1fe973001fc4691402324",
+    "sha256_after": "1e716e4ea91226267c7c08f24ac04b9f4075fe5360a1fe973001fc4691402324",
+    "unchanged": true
+  },
+  {
+    "original_path": "query_smoke_counts.json",
+    "final_path": "results/validation/query_smoke_counts.json",
+    "sha256_before": "f2bfc3a0aa4ef901509ff56f6c9793b4cc44dd84959b1f6a179fe2a5d21abd33",
+    "sha256_after": "f2bfc3a0aa4ef901509ff56f6c9793b4cc44dd84959b1f6a179fe2a5d21abd33",
+    "unchanged": true
+  },
+  {
+    "original_path": "VISUALIZATIONS.md",
+    "final_path": "documentation/VISUALIZATIONS.md",
+    "sha256_before": "9fb66b5e78b331ca14d2379bd86acb7e044ddcfd20b42dac6ced237e88294ebd",
+    "sha256_after": "c4810cc6a3d3b307f315391c76436bb386d5756b82c33e8fcc5c04db8c698c33",
+    "unchanged": false
+  },
+  {
+    "original_path": "Query_Logic_Review.md",
+    "final_path": "documentation/Query_Logic_Review.md",
+    "sha256_before": "7d58461607f481b76dc91a584b617d25a4bf9d86a0cf285f07a928127985c79d",
+    "sha256_after": "7e922fe487529d32d1324db1a291c661b31b3d7ef229002d017c298d83016426",
+    "unchanged": false
+  },
+  {
+    "original_path": "requirements.txt",
+    "final_path": "requirements.txt",
+    "sha256_before": "d8f7b0692918589b76fc2fcab83ca1bfd0d0082bcd19864f77788075d924c32f",
+    "sha256_after": "8112ee86f6e3c3d85bf39c8c0dfe46e631d3d36e48b4abd221ec6e77ece20ee9",
+    "unchanged": false
+  },
+  {
+    "original_path": "acquire_sources.py",
+    "final_path": "scripts/acquire_sources.py",
+    "sha256_before": "dc52a80b37d96849243303906efe09d42ee5cf6b0d849a00656bea5f9304e7cd",
+    "sha256_after": "599d292ca2101930badff1def30c92cbca235ff0de838ce524596587f35cd080",
+    "unchanged": false
+  },
+  {
+    "original_path": "generation_summary.json",
+    "final_path": "data/generation_summary.json",
+    "sha256_before": "7fe41f316bfbe5bdbe13a7c610c38dd415e8ea773e23c0f88dcf93083dd86cb0",
+    "sha256_after": "7fe41f316bfbe5bdbe13a7c610c38dd415e8ea773e23c0f88dcf93083dd86cb0",
+    "unchanged": true
+  },
+  {
+    "original_path": "reproducibility_checks.json",
+    "final_path": "results/validation/reproducibility_checks.json",
+    "sha256_before": "13d745c4456a0e12451fd819b1d5929567aac4bfc2eef496eeaf0177f50b496c",
+    "sha256_after": "13d745c4456a0e12451fd819b1d5929567aac4bfc2eef496eeaf0177f50b496c",
+    "unchanged": true
+  },
+  {
+    "original_path": "Judicial_Proceedings_Analytics.sql",
+    "final_path": "sql/Judicial_Proceedings_Analytics.sql",
+    "sha256_before": "7fa55f5470472325957271ace903df6e2e87109812e3b78789610a01aff9ece4",
+    "sha256_after": "7fa55f5470472325957271ace903df6e2e87109812e3b78789610a01aff9ece4",
+    "unchanged": true
+  },
+  {
+    "original_path": "SQL_Changes.md",
+    "final_path": "documentation/SQL_Changes.md",
+    "sha256_before": "f6e7ddfcd14b31ae7f36ecff0ff3a3613b60e59d445311814d83a385b003acae",
+    "sha256_after": "dd0225bd438aff4c0c90f401d7faa2395d0b8cd3cb05ede242f0995f64702d64",
+    "unchanged": false
+  },
+  {
+    "original_path": "database.py",
+    "final_path": "database.py",
+    "sha256_before": "d6117aa46cda4061f2b8e4b479e09142186e6d24414f4c2d91249c38fb302b04",
+    "sha256_after": "8fbb313f8660639466aeae040637e3245ff7f8db2f43dfa325e237415798377e",
+    "unchanged": false
+  },
+  {
+    "original_path": "background_comparison.csv",
+    "final_path": "results/background_comparison.csv",
+    "sha256_before": "5283746f69321d7cee42a68f24369e67772fc161ee9bc3b01e4e6af24ca30cef",
+    "sha256_after": "5283746f69321d7cee42a68f24369e67772fc161ee9bc3b01e4e6af24ca30cef",
+    "unchanged": true
+  },
+  {
+    "original_path": "Databases Project Part 1.docx",
+    "final_path": "documentation/phase_I/Databases Project Part 1.docx",
+    "sha256_before": "64c789b8f0cb1b3807f34316d5ebfda51866bb577a996b9f994ca99bc0a17ebe",
+    "sha256_after": "64c789b8f0cb1b3807f34316d5ebfda51866bb577a996b9f994ca99bc0a17ebe",
+    "unchanged": true
+  },
+  {
+    "original_path": "Judicial_Proceedings_All_26_Queries.sql",
+    "final_path": "sql/Judicial_Proceedings_All_26_Queries.sql",
+    "sha256_before": "678ac08593aaecd000c1015cd5a2c08b5b53eb7d64d08c6107df8222a0ec1f34",
+    "sha256_after": "678ac08593aaecd000c1015cd5a2c08b5b53eb7d64d08c6107df8222a0ec1f34",
+    "unchanged": true
+  },
+  {
+    "original_path": "Data_Methodology.md",
+    "final_path": "documentation/Data_Methodology.md",
+    "sha256_before": "b21a93843b5f0d7b3a7488155977a04802181b5a885afd1cda74dbf1a3ca7044",
+    "sha256_after": "29547a90818dd832ac983dbbea8340d9d4b1647c9595372d115835892ea1b209",
+    "unchanged": false
+  },
+  {
+    "original_path": "visualizations.py",
+    "final_path": "visualizations.py",
+    "sha256_before": "bc720cab3a64302392c7641752c5774e433f71e1b89ece49752240b2e8e15371",
+    "sha256_after": "3a34fdbbea4032751e6e2bb3a8b10184c02d6ba123d5aee205ff6411bf7dcfd4",
+    "unchanged": false
+  },
+  {
+    "original_path": "Hw4 Part 1.pdf",
+    "final_path": "documentation/phase_I/Hw4 Part 1.pdf",
+    "sha256_before": "371bf4bf9c0cd2e4413f37ee4e1d1b2dd782f0bcc72770a9a4ff9fb0e7278373",
+    "sha256_after": "371bf4bf9c0cd2e4413f37ee4e1d1b2dd782f0bcc72770a9a4ff9fb0e7278373",
+    "unchanged": true
+  },
+  {
+    "original_path": "generate_data.py",
+    "final_path": "scripts/generate_data.py",
+    "sha256_before": "02f1e2c13e478200a87ea41f45dae466e7d45ac32d0dce506054cbeab51b8bb8",
+    "sha256_after": "64eb3c2e963a3f05c83b6d480a2688d27ee7a2efc66b1fcc2227857ffc559b6b",
+    "unchanged": false
+  },
+  {
+    "original_path": "metadata.yml",
+    "final_path": "documentation/phase_I/metadata.yml",
+    "sha256_before": "0ee9bf7b4fcc506a68613dac8e8723cded0e227d1ad6600eecd39c3a1b25b0f0",
+    "sha256_after": "0ee9bf7b4fcc506a68613dac8e8723cded0e227d1ad6600eecd39c3a1b25b0f0",
+    "unchanged": true
+  },
+  {
+    "original_path": "verify_population.py",
+    "final_path": "scripts/verify_population.py",
+    "sha256_before": "4f835ea422815f66bea9ad11c7021e00f46d7e9cc7b35f84dd51367c0cf7efac",
+    "sha256_after": "ff723a3a93fd8ba3a584b91decd83d227147fc4a569662b6f6c9e6a02232d78c",
+    "unchanged": false
+  },
+  {
+    "original_path": "601.415.pr2.pdf",
+    "final_path": "documentation/601.415.pr2.pdf",
+    "sha256_before": "9c862700cb101666e88a57679e7da49e3b406b525fc96788a62c9746414dc1d2",
+    "sha256_after": "9c862700cb101666e88a57679e7da49e3b406b525fc96788a62c9746414dc1d2",
+    "unchanged": true
+  },
+  {
+    "original_path": "app.py",
+    "final_path": "app.py",
+    "sha256_before": "a817b5ac64132bf3be52d8b094d0f63c0bc8314cfff698d175ec68a597675960",
+    "sha256_after": "13030929b499ea5edd205ffd1a67fba7462250e2cbc31fafd21560ce843ec1cd",
+    "unchanged": false
+  },
+  {
+    "original_path": "analytics.py",
+    "final_path": "analytics.py",
+    "sha256_before": "0012572faf19fe842e394f88bc7f22586297818be9bcdfade913af711ad0a8ef",
+    "sha256_after": "ceaf0d1fe5efb859cdd271b5e8c7f0175cd36d03632571ba3877f225e6414a83",
+    "unchanged": false
+  },
+  {
+    "original_path": ".env.example",
+    "final_path": ".env.example",
+    "sha256_before": "adcaa7d7dd0421c7aec3c28dda5c0914d5cdbe0ffd6702e4dfcae9855d75704f",
+    "sha256_after": "45641b95d27251d62a4ee975222ab2a3a40f1f0d70919301025a2470789b33a2",
+    "unchanged": false
+  },
+  {
+    "original_path": "rebuild_verification.json",
+    "final_path": "results/validation/rebuild_verification.json",
+    "sha256_before": "8a98b91de9a55b6431deeaf780fc0a713ae25b894c5982d1f4e93e2eabafd732",
+    "sha256_after": "8a98b91de9a55b6431deeaf780fc0a713ae25b894c5982d1f4e93e2eabafd732",
+    "unchanged": true
+  },
+  {
+    "original_path": "Analytics_Methodology.md",
+    "final_path": "documentation/Analytics_Methodology.md",
+    "sha256_before": "da5da5fcafc475684994c0c3af25db2d36ab1c4d850c60d6bec45a0440071d94",
+    "sha256_after": "3e9d19850d8ff4a3ef808f928fc96c0a8d82ea084c05c8dfedc186ca719718ab",
+    "unchanged": false
+  },
+  {
+    "original_path": "Judicial_Proceedings_DDL.sql",
+    "final_path": "sql/Judicial_Proceedings_DDL.sql",
+    "sha256_before": "b4d9482ff5be21ab70af7cd45285a63ffe43f195edfeca826e96b515eea23d6f",
+    "sha256_after": "b4d9482ff5be21ab70af7cd45285a63ffe43f195edfeca826e96b515eea23d6f",
+    "unchanged": true
+  },
+  {
+    "original_path": "scenario_manifest.json",
+    "final_path": "data/scenario_manifest.json",
+    "sha256_before": "5d0330403b9305758b7875c9154fe0e54dd60c6ddef8bd8a6e13dcfb027413fa",
+    "sha256_after": "5d0330403b9305758b7875c9154fe0e54dd60c6ddef8bd8a6e13dcfb027413fa",
+    "unchanged": true
+  },
+  {
+    "original_path": "Judicial_Proceedings_Data.sql",
+    "final_path": "sql/Judicial_Proceedings_Data.sql",
+    "sha256_before": "c06c28e2c44cd223db43b5938a2d982f3f3f5ee478cbf4323fcdc5ce115c7215",
+    "sha256_after": "c06c28e2c44cd223db43b5938a2d982f3f3f5ee478cbf4323fcdc5ce115c7215",
+    "unchanged": true
+  },
+  {
+    "original_path": "Query_Validation.md",
+    "final_path": "documentation/Query_Validation.md",
+    "sha256_before": "7d7fda5d0caf177fe3fb1d912e001f7c52eb7b47e66ed70008ba8d5e620a54db",
+    "sha256_after": "b2f4e8de0e09cf9d7e29b24ab627f9d5f16dde9e1c0be045db83482e3a5229b4",
+    "unchanged": false
+  },
+  {
+    "original_path": "source_data/bpd_open_data.html",
+    "final_path": "data/source_data/bpd_open_data.html",
+    "sha256_before": "9664d00e5f6d5b2e5d472429bad9065d816fdecb0835eac23083c069f187be5c",
+    "sha256_after": "9664d00e5f6d5b2e5d472429bad9065d816fdecb0835eac23083c069f187be5c",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/fdluc09.pdf",
+    "final_path": "data/source_data/fdluc09.pdf",
+    "sha256_before": "0417e59d03f1daf722013be70026de4aa4650acddab270952f24e4bb981c9d60",
+    "sha256_after": "0417e59d03f1daf722013be70026de4aa4650acddab270952f24e4bb981c9d60",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/fdluc09t20.csv",
+    "final_path": "data/source_data/fdluc09t20.csv",
+    "sha256_before": "d4c6f8b2b297372dfcaad8996deb7597b5a22f016fbf23d160bfa8b20a2a0575",
+    "sha256_after": "d4c6f8b2b297372dfcaad8996deb7597b5a22f016fbf23d160bfa8b20a2a0575",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/fdluc09t21.csv",
+    "final_path": "data/source_data/fdluc09t21.csv",
+    "sha256_before": "f90bd5ed67f738c28e33790ae2b684897f7d11b0e85aeb1762b73dcf9e36194f",
+    "sha256_after": "f90bd5ed67f738c28e33790ae2b684897f7d11b0e85aeb1762b73dcf9e36194f",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/BPD_2024_nibrs_offense_groups.json",
+    "final_path": "data/source_data/BPD_2024_nibrs_offense_groups.json",
+    "sha256_before": "106e5d342954e2b2a1e2e79d41ea6735b2474e9b09475434432a555a06530b55",
+    "sha256_after": "106e5d342954e2b2a1e2e79d41ea6735b2474e9b09475434432a555a06530b55",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/BPD_nibrs_record_count.json",
+    "final_path": "data/source_data/BPD_nibrs_record_count.json",
+    "sha256_before": "f0fe08c073a9392abb73323faaf6167c5333caeaedf141ee3f35f348b4ccb9c0",
+    "sha256_after": "f0fe08c073a9392abb73323faaf6167c5333caeaedf141ee3f35f348b4ccb9c0",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/BPD_2024_nibrs_offense.json",
+    "final_path": "data/source_data/BPD_2024_nibrs_offense.json",
+    "sha256_before": "106e5d342954e2b2a1e2e79d41ea6735b2474e9b09475434432a555a06530b55",
+    "sha256_after": "106e5d342954e2b2a1e2e79d41ea6735b2474e9b09475434432a555a06530b55",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/access_log.json",
+    "final_path": "data/source_data/access_log.json",
+    "sha256_before": "13cac85340264b43d38e0ee231ebe028b2cc0d553000c76085db1bab2eda0a87",
+    "sha256_after": "13cac85340264b43d38e0ee231ebe028b2cc0d553000c76085db1bab2eda0a87",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/bpd_2024_total.json",
+    "final_path": "data/source_data/bpd_2024_total.json",
+    "sha256_before": "55086eaf60c941b649a7d0f8dcb615d22ada0278e02c6b2b35657db39a35e8d9",
+    "sha256_after": "55086eaf60c941b649a7d0f8dcb615d22ada0278e02c6b2b35657db39a35e8d9",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/maryland_about.html",
+    "final_path": "data/source_data/maryland_about.html",
+    "sha256_before": "d79c4a7f3ef9c4ed6b282cc5aacc42bd3babdd86840aa611ea7506696cca6bc1",
+    "sha256_after": "d79c4a7f3ef9c4ed6b282cc5aacc42bd3babdd86840aa611ea7506696cca6bc1",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/bpd_2024_counts.json",
+    "final_path": "data/source_data/bpd_2024_counts.json",
+    "sha256_before": "eed668e1f6d440f8f9e46a5f769ae1d6fa4908e4f144602aa44fc13c2077c519",
+    "sha256_after": "eed668e1f6d440f8f9e46a5f769ae1d6fa4908e4f144602aa44fc13c2077c519",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/bjs_scps.html",
+    "final_path": "data/source_data/bjs_scps.html",
+    "sha256_before": "545c24acfe5dc16306862ef7c1b724ed1b02795c42270afb8ef3d633e10a1ab5",
+    "sha256_after": "545c24acfe5dc16306862ef7c1b724ed1b02795c42270afb8ef3d633e10a1ab5",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/bjs_case_processing.html",
+    "final_path": "data/source_data/bjs_case_processing.html",
+    "sha256_before": "30155dd5fc121333fd035f9191b2432858d68871cd1d052dc8d0834508fc1fb1",
+    "sha256_after": "30155dd5fc121333fd035f9191b2432858d68871cd1d052dc8d0834508fc1fb1",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/distributions.json",
+    "final_path": "data/source_data/distributions.json",
+    "sha256_before": "ed4a2a59daf8e5e6090f7978fa3c08e0147404817c281f1697a9b0f632afbafa",
+    "sha256_after": "ed4a2a59daf8e5e6090f7978fa3c08e0147404817c281f1697a9b0f632afbafa",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/maryland_circuit_download.txt",
+    "final_path": "data/source_data/maryland_circuit_download.txt",
+    "sha256_before": "4659e44196ace96f6639144e521f997985c31cf602f5ebdd64d740c5c54a1129",
+    "sha256_after": "4659e44196ace96f6639144e521f997985c31cf602f5ebdd64d740c5c54a1129",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/BPD_2024_nibrs_weapon.json",
+    "final_path": "data/source_data/BPD_2024_nibrs_weapon.json",
+    "sha256_before": "58c6334e566385af4a6e55f8d34065dfe3617fb4feec2f212d3e680c3fd05ee1",
+    "sha256_after": "58c6334e566385af4a6e55f8d34065dfe3617fb4feec2f212d3e680c3fd05ee1",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/BPD_2024_nibrs_district.json",
+    "final_path": "data/source_data/BPD_2024_nibrs_district.json",
+    "sha256_before": "c7f3693ec96d46dc1e7ea0de573036f604504b86e91fa191e6e19abc842da349",
+    "sha256_after": "c7f3693ec96d46dc1e7ea0de573036f604504b86e91fa191e6e19abc842da349",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/bpd_metadata.json",
+    "final_path": "data/source_data/bpd_metadata.json",
+    "sha256_before": "954417bdecb7aee1612e0965c9e072b5372390afa0be30651cde36ebbb26e08a",
+    "sha256_after": "954417bdecb7aee1612e0965c9e072b5372390afa0be30651cde36ebbb26e08a",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/fdluc09.zip",
+    "final_path": "data/source_data/fdluc09.zip",
+    "sha256_before": "f86c190218054fa34f10892e58f5142e343ec7b359cbd2731d6d462c40705040",
+    "sha256_after": "f86c190218054fa34f10892e58f5142e343ec7b359cbd2731d6d462c40705040",
+    "unchanged": true
+  },
+  {
+    "original_path": "source_data/BPD_2024_nibrs_premise.json",
+    "final_path": "data/source_data/BPD_2024_nibrs_premise.json",
+    "sha256_before": "8370669650c0f0da86ecbad6b3b19d09628c5a8ae93002038d67b08e87b26406",
+    "sha256_after": "8370669650c0f0da86ecbad6b3b19d09628c5a8ae93002038d67b08e87b26406",
+    "unchanged": true
+  },
+  {
+    "original_path": "query_outputs/validation_summary.json",
+    "final_path": "results/query_outputs/validation_summary.json",
+    "sha256_before": "06f9c65f6046441471ce618ff9ede837189c6effe62cfe4ff3c8c9be518182fe",
+    "sha256_after": "06f9c65f6046441471ce618ff9ede837189c6effe62cfe4ff3c8c9be518182fe",
+    "unchanged": true
+  }
+]

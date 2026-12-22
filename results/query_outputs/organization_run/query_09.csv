@@ -1,0 +1,2 @@
+CaseNumber,IncidentType,EvidenceID,SampleType,Substance,Concentration,Unit,ToxicologyFindings,ExaminationFindings,ExaminerConclusion
+SYN-2024-00003,Suspected poisoning,6,Blood,Fictional toxicant T,12.5000,mg/L,Simulated assay; no clinical interpretation,Fictional examination: observations limited by sample quality,Fictional assay detected the listed substance; administration is not established

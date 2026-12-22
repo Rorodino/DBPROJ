@@ -1,0 +1,2 @@
+CaseNumber,MotionID,MovingParty,MovingPartyRole,EvidenceID,ChallengedEvidence,LegalBasis,FilingDate,Ruling,RulingScope,RulingDate
+SYN-2024-00001,1,Fictional Person00008,Defendant,4,Fictional digital exhibit for scenario 1,Authenticity and integrity of export provenance disputed,2024-04-24,Granted,In part,2024-08-12

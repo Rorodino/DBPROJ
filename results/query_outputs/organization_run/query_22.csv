@@ -1,0 +1,50 @@
+CaseNumber,ClaimID,ClaimType,DamageType,AmountRequested,AmountAwarded,PercentageDifference
+SYN-2024-00002,1,Negligence,Compensatory,95000.00,75607.72,-20.41
+SYN-2024-00002,2,Intentional tort,Compensatory,19000.00,8193.35,-56.88
+SYN-2024-00002,3,Negligence,Compensatory,6000.00,2868.50,-52.19
+SYN-2024-00268,7,Negligence,Compensatory,75000.00,0.00,-100.00
+SYN-2024-00269,8,Breach of contract,Compensatory,66000.00,0.00,-100.00
+SYN-2024-00273,13,Breach of contract,Compensatory,95000.00,0.00,-100.00
+SYN-2024-00276,16,Trespass,Compensatory,71000.00,0.00,-100.00
+SYN-2024-00277,17,Negligence,Compensatory,19000.00,0.00,-100.00
+SYN-2024-00277,18,Intentional tort,Compensatory,14000.00,0.00,-100.00
+SYN-2024-00278,19,Negligence,Compensatory,53000.00,28339.70,-46.53
+SYN-2024-00281,22,Breach of contract,Compensatory,66000.00,32812.37,-50.28
+SYN-2024-00286,27,Negligence,Compensatory,98000.00,0.00,-100.00
+SYN-2024-00288,29,Negligence,Compensatory,13000.00,7148.35,-45.01
+SYN-2024-00293,34,Breach of contract,Compensatory,43000.00,26577.13,-38.19
+SYN-2024-00297,38,Negligence,Compensatory,77000.00,40747.74,-47.08
+SYN-2024-00301,42,Breach of contract,Compensatory,64000.00,0.00,-100.00
+SYN-2024-00302,43,Breach of contract,Compensatory,63000.00,0.00,-100.00
+SYN-2024-00303,44,Negligence,Compensatory,71000.00,33697.57,-52.54
+SYN-2024-00304,45,Breach of contract,Compensatory,47000.00,0.00,-100.00
+SYN-2024-00312,55,Trespass,Compensatory,43000.00,0.00,-100.00
+SYN-2024-00322,65,Negligence,Compensatory,43000.00,25036.31,-41.78
+SYN-2024-00329,73,Negligence,Compensatory,84000.00,43102.39,-48.69
+SYN-2024-00330,74,Negligence,Compensatory,72000.00,31329.04,-56.49
+SYN-2024-00335,80,Trespass,Compensatory,62000.00,0.00,-100.00
+SYN-2024-00336,81,Negligence,Compensatory,34000.00,0.00,-100.00
+SYN-2024-00339,84,Trespass,Compensatory,96000.00,0.00,-100.00
+SYN-2024-00348,93,Negligence,Compensatory,79000.00,0.00,-100.00
+SYN-2024-00349,94,Trespass,Compensatory,36000.00,11634.25,-67.68
+SYN-2024-00349,95,Nuisance,Compensatory,93000.00,29799.38,-67.96
+SYN-2024-00352,99,Trespass,Compensatory,98000.00,52209.75,-46.72
+SYN-2024-00353,100,Trespass,Compensatory,95000.00,0.00,-100.00
+SYN-2024-00354,101,Breach of contract,Compensatory,35000.00,17287.82,-50.61
+SYN-2024-00354,102,Breach of warranty,Compensatory,73000.00,61683.50,-15.50
+SYN-2024-00355,103,Negligence,Compensatory,26000.00,18214.23,-29.95
+SYN-2024-00356,104,Trespass,Compensatory,39000.00,0.00,-100.00
+SYN-2024-00359,108,Breach of contract,Compensatory,41000.00,0.00,-100.00
+SYN-2024-00362,112,Negligence,Compensatory,5000.00,3536.82,-29.26
+SYN-2024-00368,119,Breach of contract,Compensatory,16000.00,0.00,-100.00
+SYN-2024-00371,122,Negligence,Compensatory,93000.00,48135.03,-48.24
+SYN-2024-00372,123,Breach of contract,Compensatory,78000.00,0.00,-100.00
+SYN-2024-00376,128,Breach of contract,Compensatory,8000.00,4118.81,-48.51
+SYN-2024-00381,133,Breach of contract,Compensatory,84000.00,69698.15,-17.03
+SYN-2024-00382,134,Negligence,Compensatory,82000.00,0.00,-100.00
+SYN-2024-00383,135,Negligence,Compensatory,11000.00,0.00,-100.00
+SYN-2024-00385,138,Breach of contract,Compensatory,68000.00,43225.95,-36.43
+SYN-2024-00390,144,Breach of contract,Compensatory,76000.00,0.00,-100.00
+SYN-2024-00392,146,Breach of contract,Compensatory,42000.00,0.00,-100.00
+SYN-2024-00394,148,Negligence,Compensatory,11000.00,2384.82,-78.32
+SYN-2024-00395,149,Negligence,Compensatory,30000.00,10442.32,-65.19

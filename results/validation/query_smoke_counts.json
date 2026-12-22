@@ -1,0 +1,132 @@
+[
+  {
+    "query": 1,
+    "rows": 3,
+    "status": "executed"
+  },
+  {
+    "query": 2,
+    "rows": 0,
+    "status": "known impossible predicate"
+  },
+  {
+    "query": 3,
+    "rows": 20,
+    "status": "executed"
+  },
+  {
+    "query": 4,
+    "rows": 402,
+    "status": "executed"
+  },
+  {
+    "query": 5,
+    "rows": 2,
+    "status": "executed"
+  },
+  {
+    "query": 6,
+    "rows": 3,
+    "status": "executed"
+  },
+  {
+    "query": 7,
+    "rows": 5,
+    "status": "executed"
+  },
+  {
+    "query": 8,
+    "rows": 3,
+    "status": "executed"
+  },
+  {
+    "query": 9,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 10,
+    "rows": 40,
+    "status": "executed"
+  },
+  {
+    "query": 11,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 12,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 13,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 14,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 15,
+    "rows": 91,
+    "status": "executed"
+  },
+  {
+    "query": 16,
+    "rows": 95,
+    "status": "executed"
+  },
+  {
+    "query": 17,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 18,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 19,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 20,
+    "rows": 2,
+    "status": "executed"
+  },
+  {
+    "query": 21,
+    "rows": 2,
+    "status": "executed"
+  },
+  {
+    "query": 22,
+    "rows": 49,
+    "status": "executed"
+  },
+  {
+    "query": 23,
+    "rows": 7,
+    "status": "executed"
+  },
+  {
+    "query": 24,
+    "rows": 1,
+    "status": "executed"
+  },
+  {
+    "query": 25,
+    "rows": 6,
+    "status": "executed"
+  },
+  {
+    "query": 26,
+    "rows": 2,
+    "status": "executed"
+  }
+]

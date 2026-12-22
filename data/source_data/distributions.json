@@ -1,0 +1,1175 @@
+{
+  "police_population": "2024 API records, not deduplicated incidents or court cases",
+  "police_record_count": 58066,
+  "police_joint": [
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "CENTRAL",
+      "count": 738
+    },
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "EASTERN",
+      "count": 581
+    },
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHEAST",
+      "count": 566
+    },
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHERN",
+      "count": 507
+    },
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "NORTHWEST",
+      "count": 552
+    },
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHEAST",
+      "count": 641
+    },
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHERN",
+      "count": 506
+    },
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "SOUTHWEST",
+      "count": 557
+    },
+    {
+      "offense": "AGG. ASSAULT",
+      "district": "WESTERN",
+      "count": 783
+    },
+    {
+      "offense": "ANIMAL CRUELTY",
+      "district": "EASTERN",
+      "count": 2
+    },
+    {
+      "offense": "ANIMAL CRUELTY",
+      "district": "NORTHEAST",
+      "count": 2
+    },
+    {
+      "offense": "ANIMAL CRUELTY",
+      "district": "NORTHERN",
+      "count": 1
+    },
+    {
+      "offense": "ANIMAL CRUELTY",
+      "district": "SOUTHERN",
+      "count": 2
+    },
+    {
+      "offense": "ANIMAL CRUELTY",
+      "district": "SOUTHWEST",
+      "count": 1
+    },
+    {
+      "offense": "ANIMAL CRUELTY",
+      "district": "WESTERN",
+      "count": 2
+    },
+    {
+      "offense": "ARSON",
+      "district": "CENTRAL",
+      "count": 19
+    },
+    {
+      "offense": "ARSON",
+      "district": "EASTERN",
+      "count": 9
+    },
+    {
+      "offense": "ARSON",
+      "district": "NORTHEAST",
+      "count": 10
+    },
+    {
+      "offense": "ARSON",
+      "district": "NORTHERN",
+      "count": 9
+    },
+    {
+      "offense": "ARSON",
+      "district": "NORTHWEST",
+      "count": 10
+    },
+    {
+      "offense": "ARSON",
+      "district": "SOUTHEAST",
+      "count": 10
+    },
+    {
+      "offense": "ARSON",
+      "district": "SOUTHERN",
+      "count": 22
+    },
+    {
+      "offense": "ARSON",
+      "district": "SOUTHWEST",
+      "count": 13
+    },
+    {
+      "offense": "ARSON",
+      "district": "WESTERN",
+      "count": 23
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "Unknown",
+      "count": 2
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "CENTRAL",
+      "count": 542
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "EASTERN",
+      "count": 480
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "NORTHEAST",
+      "count": 1104
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "NORTHERN",
+      "count": 700
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "NORTHWEST",
+      "count": 633
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "SOUTHEAST",
+      "count": 768
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "SOUTHERN",
+      "count": 898
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "SOUTHWEST",
+      "count": 520
+    },
+    {
+      "offense": "AUTO THEFT",
+      "district": "WESTERN",
+      "count": 458
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "CENTRAL",
+      "count": 432
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "EASTERN",
+      "count": 308
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "NORTHEAST",
+      "count": 264
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "NORTHERN",
+      "count": 367
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "NORTHWEST",
+      "count": 338
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "SOUTHEAST",
+      "count": 495
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "SOUTHERN",
+      "count": 391
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "SOUTHWEST",
+      "count": 351
+    },
+    {
+      "offense": "BURGLARY",
+      "district": "WESTERN",
+      "count": 390
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "CENTRAL",
+      "count": 1591
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "EASTERN",
+      "count": 1092
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHEAST",
+      "count": 979
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHERN",
+      "count": 911
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "NORTHWEST",
+      "count": 885
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHEAST",
+      "count": 1059
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHERN",
+      "count": 1121
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "SOUTHWEST",
+      "count": 1141
+    },
+    {
+      "offense": "COMMON ASSAULT",
+      "district": "WESTERN",
+      "count": 1202
+    },
+    {
+      "offense": "DRUG/NARCOTIC VIOLATIONS",
+      "district": "CENTRAL",
+      "count": 1
+    },
+    {
+      "offense": "DRUG/NARCOTIC VIOLATIONS",
+      "district": "SOUTHWEST",
+      "count": 5
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "CENTRAL",
+      "count": 3
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "EASTERN",
+      "count": 5
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "NORTHEAST",
+      "count": 12
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "NORTHERN",
+      "count": 7
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "NORTHWEST",
+      "count": 5
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "SOUTHEAST",
+      "count": 7
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "SOUTHERN",
+      "count": 4
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "SOUTHWEST",
+      "count": 1
+    },
+    {
+      "offense": "EXTORTION",
+      "district": "WESTERN",
+      "count": 1
+    },
+    {
+      "offense": "FRAUD",
+      "district": "CENTRAL",
+      "count": 370
+    },
+    {
+      "offense": "FRAUD",
+      "district": "EASTERN",
+      "count": 199
+    },
+    {
+      "offense": "FRAUD",
+      "district": "NORTHEAST",
+      "count": 333
+    },
+    {
+      "offense": "FRAUD",
+      "district": "NORTHERN",
+      "count": 313
+    },
+    {
+      "offense": "FRAUD",
+      "district": "NORTHWEST",
+      "count": 225
+    },
+    {
+      "offense": "FRAUD",
+      "district": "OUT OF JURISDICTION",
+      "count": 1
+    },
+    {
+      "offense": "FRAUD",
+      "district": "SOUTHEAST",
+      "count": 315
+    },
+    {
+      "offense": "FRAUD",
+      "district": "SOUTHERN",
+      "count": 249
+    },
+    {
+      "offense": "FRAUD",
+      "district": "SOUTHWEST",
+      "count": 181
+    },
+    {
+      "offense": "FRAUD",
+      "district": "WESTERN",
+      "count": 150
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "CENTRAL",
+      "count": 13
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "EASTERN",
+      "count": 25
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "NORTHEAST",
+      "count": 14
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "NORTHERN",
+      "count": 18
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "NORTHWEST",
+      "count": 26
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "SOUTHEAST",
+      "count": 20
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "SOUTHERN",
+      "count": 20
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "SOUTHWEST",
+      "count": 24
+    },
+    {
+      "offense": "HOMICIDE",
+      "district": "WESTERN",
+      "count": 36
+    },
+    {
+      "offense": "HUMAN TRAFFICKING",
+      "district": "CENTRAL",
+      "count": 4
+    },
+    {
+      "offense": "HUMAN TRAFFICKING",
+      "district": "NORTHEAST",
+      "count": 1
+    },
+    {
+      "offense": "HUMAN TRAFFICKING",
+      "district": "NORTHWEST",
+      "count": 1
+    },
+    {
+      "offense": "HUMAN TRAFFICKING",
+      "district": "SOUTHEAST",
+      "count": 2
+    },
+    {
+      "offense": "HUMAN TRAFFICKING",
+      "district": "SOUTHERN",
+      "count": 1
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "CENTRAL",
+      "count": 201
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "EASTERN",
+      "count": 170
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "NORTHEAST",
+      "count": 159
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "NORTHERN",
+      "count": 110
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "NORTHWEST",
+      "count": 134
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "SOUTHEAST",
+      "count": 185
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "SOUTHERN",
+      "count": 188
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "SOUTHWEST",
+      "count": 161
+    },
+    {
+      "offense": "INTIMIDATION",
+      "district": "WESTERN",
+      "count": 121
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "CENTRAL",
+      "count": 2
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "EASTERN",
+      "count": 3
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "NORTHEAST",
+      "count": 4
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "NORTHERN",
+      "count": 9
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "NORTHWEST",
+      "count": 6
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "SOUTHEAST",
+      "count": 3
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "SOUTHERN",
+      "count": 5
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "SOUTHWEST",
+      "count": 11
+    },
+    {
+      "offense": "KIDNAPPING",
+      "district": "WESTERN",
+      "count": 11
+    },
+    {
+      "offense": "LARCENY",
+      "district": "Unknown",
+      "count": 3
+    },
+    {
+      "offense": "LARCENY",
+      "district": "CENTRAL",
+      "count": 1021
+    },
+    {
+      "offense": "LARCENY",
+      "district": "EASTERN",
+      "count": 582
+    },
+    {
+      "offense": "LARCENY",
+      "district": "NORTHEAST",
+      "count": 546
+    },
+    {
+      "offense": "LARCENY",
+      "district": "NORTHERN",
+      "count": 626
+    },
+    {
+      "offense": "LARCENY",
+      "district": "NORTHWEST",
+      "count": 473
+    },
+    {
+      "offense": "LARCENY",
+      "district": "SOUTHEAST",
+      "count": 779
+    },
+    {
+      "offense": "LARCENY",
+      "district": "SOUTHERN",
+      "count": 727
+    },
+    {
+      "offense": "LARCENY",
+      "district": "SOUTHWEST",
+      "count": 470
+    },
+    {
+      "offense": "LARCENY",
+      "district": "WESTERN",
+      "count": 561
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "Unknown",
+      "count": 1
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "CENTRAL",
+      "count": 388
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "EASTERN",
+      "count": 293
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHEAST",
+      "count": 704
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHERN",
+      "count": 356
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "NORTHWEST",
+      "count": 347
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHEAST",
+      "count": 825
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHERN",
+      "count": 525
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "SOUTHWEST",
+      "count": 264
+    },
+    {
+      "offense": "LARCENY FROM AUTO",
+      "district": "WESTERN",
+      "count": 222
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "CENTRAL",
+      "count": 155
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "EASTERN",
+      "count": 189
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "NORTHEAST",
+      "count": 217
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "NORTHERN",
+      "count": 171
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "NORTHWEST",
+      "count": 222
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "SOUTHEAST",
+      "count": 242
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "SOUTHERN",
+      "count": 397
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "SOUTHWEST",
+      "count": 200
+    },
+    {
+      "offense": "LARCENY OF MOTOR VEHICLE PARTS OR ACCESSORIES",
+      "district": "WESTERN",
+      "count": 165
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "CENTRAL",
+      "count": 4
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "EASTERN",
+      "count": 2
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "NORTHEAST",
+      "count": 3
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "NORTHERN",
+      "count": 9
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "NORTHWEST",
+      "count": 4
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "SOUTHEAST",
+      "count": 3
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "SOUTHERN",
+      "count": 2
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "SOUTHWEST",
+      "count": 2
+    },
+    {
+      "offense": "PORNOGRAPHY",
+      "district": "WESTERN",
+      "count": 2
+    },
+    {
+      "offense": "RAPE",
+      "district": "CENTRAL",
+      "count": 54
+    },
+    {
+      "offense": "RAPE",
+      "district": "EASTERN",
+      "count": 39
+    },
+    {
+      "offense": "RAPE",
+      "district": "NORTHEAST",
+      "count": 38
+    },
+    {
+      "offense": "RAPE",
+      "district": "NORTHERN",
+      "count": 34
+    },
+    {
+      "offense": "RAPE",
+      "district": "NORTHWEST",
+      "count": 48
+    },
+    {
+      "offense": "RAPE",
+      "district": "SOUTHEAST",
+      "count": 51
+    },
+    {
+      "offense": "RAPE",
+      "district": "SOUTHERN",
+      "count": 37
+    },
+    {
+      "offense": "RAPE",
+      "district": "SOUTHWEST",
+      "count": 30
+    },
+    {
+      "offense": "RAPE",
+      "district": "WESTERN",
+      "count": 41
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "CENTRAL",
+      "count": 649
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "EASTERN",
+      "count": 287
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "NORTHEAST",
+      "count": 330
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "NORTHERN",
+      "count": 317
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "NORTHWEST",
+      "count": 259
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "SOUTHEAST",
+      "count": 492
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "SOUTHERN",
+      "count": 268
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "SOUTHWEST",
+      "count": 253
+    },
+    {
+      "offense": "ROBBERY",
+      "district": "WESTERN",
+      "count": 401
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "CENTRAL",
+      "count": 51
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "EASTERN",
+      "count": 42
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "NORTHEAST",
+      "count": 75
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "NORTHERN",
+      "count": 45
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "NORTHWEST",
+      "count": 76
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "SOUTHEAST",
+      "count": 58
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "SOUTHERN",
+      "count": 66
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "SOUTHWEST",
+      "count": 38
+    },
+    {
+      "offense": "ROBBERY - CARJACKING",
+      "district": "WESTERN",
+      "count": 50
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "CENTRAL",
+      "count": 98
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "EASTERN",
+      "count": 39
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "NORTHEAST",
+      "count": 42
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "NORTHERN",
+      "count": 69
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "NORTHWEST",
+      "count": 60
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "SOUTHEAST",
+      "count": 100
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "SOUTHERN",
+      "count": 45
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "SOUTHWEST",
+      "count": 22
+    },
+    {
+      "offense": "ROBBERY - COMMERCIAL",
+      "district": "WESTERN",
+      "count": 52
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "CENTRAL",
+      "count": 33
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "EASTERN",
+      "count": 23
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "NORTHEAST",
+      "count": 25
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "NORTHERN",
+      "count": 26
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "NORTHWEST",
+      "count": 22
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "SOUTHEAST",
+      "count": 41
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "SOUTHERN",
+      "count": 23
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "SOUTHWEST",
+      "count": 13
+    },
+    {
+      "offense": "SEX OFFENSES",
+      "district": "WESTERN",
+      "count": 25
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "CENTRAL",
+      "count": 1215
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "EASTERN",
+      "count": 222
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "NORTHEAST",
+      "count": 176
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "NORTHERN",
+      "count": 666
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "NORTHWEST",
+      "count": 323
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "SOUTHEAST",
+      "count": 679
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "SOUTHERN",
+      "count": 245
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "SOUTHWEST",
+      "count": 87
+    },
+    {
+      "offense": "SHOPLIFTING",
+      "district": "WESTERN",
+      "count": 138
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "CENTRAL",
+      "count": 4
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "EASTERN",
+      "count": 8
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "NORTHEAST",
+      "count": 1
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "NORTHERN",
+      "count": 5
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "NORTHWEST",
+      "count": 8
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "SOUTHEAST",
+      "count": 4
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "SOUTHERN",
+      "count": 7
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "SOUTHWEST",
+      "count": 5
+    },
+    {
+      "offense": "STOLEN PROPERTY",
+      "district": "WESTERN",
+      "count": 9
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "CENTRAL",
+      "count": 1078
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "EASTERN",
+      "count": 901
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "NORTHEAST",
+      "count": 942
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "NORTHERN",
+      "count": 1000
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "NORTHWEST",
+      "count": 830
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "SOUTHEAST",
+      "count": 1013
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "SOUTHERN",
+      "count": 1009
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "SOUTHWEST",
+      "count": 995
+    },
+    {
+      "offense": "VANDALISM",
+      "district": "WESTERN",
+      "count": 828
+    },
+    {
+      "offense": "WEAPON VIOLATIONS",
+      "district": "CENTRAL",
+      "count": 4
+    },
+    {
+      "offense": "WEAPON VIOLATIONS",
+      "district": "EASTERN",
+      "count": 1
+    },
+    {
+      "offense": "WEAPON VIOLATIONS",
+      "district": "NORTHERN",
+      "count": 1
+    },
+    {
+      "offense": "WEAPON VIOLATIONS",
+      "district": "NORTHWEST",
+      "count": 3
+    },
+    {
+      "offense": "WEAPON VIOLATIONS",
+      "district": "SOUTHEAST",
+      "count": 1
+    },
+    {
+      "offense": "WEAPON VIOLATIONS",
+      "district": "SOUTHERN",
+      "count": 1
+    },
+    {
+      "offense": "WEAPON VIOLATIONS",
+      "district": "SOUTHWEST",
+      "count": 1
+    },
+    {
+      "offense": "WEAPON VIOLATIONS",
+      "district": "WESTERN",
+      "count": 4
+    }
+  ],
+  "scps_2009_arrest_to_adjudication": {
+    "cumulative_percent": [
+      5,
+      21,
+      45,
+      67,
+      85
+    ],
+    "day_bounds": [
+      [
+        3,
+        7
+      ],
+      [
+        8,
+        30
+      ],
+      [
+        31,
+        90
+      ],
+      [
+        91,
+        180
+      ],
+      [
+        181,
+        365
+      ],
+      null
+    ],
+    "weights": [
+      5,
+      16,
+      24,
+      22,
+      18,
+      15
+    ],
+    "note": "First bin simulated as 3-7 days; last bin represented as pending. Within-bin uniform draws are assumptions."
+  },
+  "scps_2009_closed_outcome_weights": {
+    "Convicted": 66,
+    "Dismissed": 25,
+    "Not guilty": 1,
+    "Diversion": 9
+  },
+  "cjssc_2005_trial_claim_percent": {
+    "Tort": 61,
+    "Contract": 33,
+    "Real property": 6
+  },
+  "cjssc_source": "https://bjs.ojp.gov/topics/courts/case-processing",
+  "cjssc_extraction": "Published FAQ: types of general civil cases disposed of by bench or jury trial; used ONLY for synthetic civil judgments."
+}

@@ -1,0 +1,55 @@
+{
+  "retrieved_at": "2026-12-22T21:36:21.632802+00:00",
+  "requests": [
+    {
+      "file": "bpd_open_data.html",
+      "url": "https://www.baltimorepolice.org/crime-stats/open-data",
+      "status": 200
+    },
+    {
+      "file": "maryland_about.html",
+      "url": "https://www.mdcourts.gov/dashboard/about",
+      "status": 403
+    },
+    {
+      "file": "bjs_scps.html",
+      "url": "https://bjs.ojp.gov/data-collection/state-court-processing-statistics-scps-and-national-pretrial-reporting-program-nprp",
+      "status": 200
+    },
+    {
+      "file": "bjs_case_processing.html",
+      "url": "https://bjs.ojp.gov/topics/courts/case-processing",
+      "status": 200
+    },
+    {
+      "file": "maryland_circuit_download.txt",
+      "url": "https://www.mdcourts.gov/sites/default/files/import/dashboard/files/CC_FD_ByCaseType.csv",
+      "status": 403
+    },
+    {
+      "file": "bpd_metadata.json",
+      "url": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/NIBRS_GroupA_Crime_Data/FeatureServer/0?f=pjson",
+      "status": 200
+    },
+    {
+      "file": "bpd_2024_counts.json",
+      "url": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/NIBRS_GroupA_Crime_Data/FeatureServer/0/query?f=json&where=CrimeDateTime+%3E%3D+TIMESTAMP+%272024-01-01+00%3A00%3A00%27+AND+CrimeDateTime+%3C+TIMESTAMP+%272025-01-01+00%3A00%3A00%27&groupByFieldsForStatistics=Description%2CNew_District&outStatistics=%5B%7B%22statisticType%22%3A+%22count%22%2C+%22onStatisticField%22%3A+%22RowID%22%2C+%22outStatisticFieldName%22%3A+%22record_count%22%7D%5D&returnGeometry=false&orderByFields=Description%2CNew_District",
+      "status": 200
+    },
+    {
+      "file": "bpd_2024_total.json",
+      "url": "https://services1.arcgis.com/UWYHeuuJISiGmgXx/ArcGIS/rest/services/NIBRS_GroupA_Crime_Data/FeatureServer/0/query?f=json&where=CrimeDateTime+%3E%3D+TIMESTAMP+%272024-01-01+00%3A00%3A00%27+AND+CrimeDateTime+%3C+TIMESTAMP+%272025-01-01+00%3A00%3A00%27&returnCountOnly=true",
+      "status": 200
+    },
+    {
+      "file": "fdluc09.pdf",
+      "url": "https://bjs.ojp.gov/content/pub/pdf/fdluc09.pdf",
+      "status": 200
+    },
+    {
+      "file": "fdluc09.zip",
+      "url": "https://bjs.ojp.gov/content/pub/sheets/fdluc09.zip",
+      "status": 200
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+CaseNumber,Plaintiff,Defendant,ClaimType,Description,ClaimStatus,CaseRelationship
+SYN-2024-00002,Fictional Person00008,Fictional Person00013,Negligence,Fictional claim arising from related incident,Judgment,Related criminal and civil proceedings
+SYN-2024-00002,Fictional Person00008,Fictional Person00013,Intentional tort,Fictional claim arising from related incident,Judgment,Related criminal and civil proceedings
+SYN-2024-00002,Fictional Person00014,Fictional Person00015,Negligence,Fictional claim arising from related incident,Judgment,Related criminal and civil proceedings

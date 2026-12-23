@@ -1,2 +1,0 @@
-CaseNumber,EvidenceID,DigitalType,AuthenticationStatus,IntegrityConcern,ChallengeReason,MotionType,AllegedDefect,ExamType,Findings,Conclusion,Ruling,RulingScope,AdmissibilityStatus
-SYN-2024-00001,4,Message export,Disputed,Metadata inconsistent,Export provenance incomplete,Motion to suppress evidence,Authenticity and integrity of export provenance disputed,Digital authentication,Fictional examination: observations limited by sample quality,Limited support for the reported event; no individual identification,Granted,In part,Excluded

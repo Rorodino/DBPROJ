@@ -1,2 +1,0 @@
-EvidenceID,CustodyID,FromPersonID,ToPersonID,TransferTime,TransferReason,DocumentationStatus,HoursSincePreviousTransfer
-1,2,,3,2024-04-05 12:00:00,Laboratory transfer,Missing signature,74

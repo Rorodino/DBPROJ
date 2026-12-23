@@ -1,8 +1,0 @@
-CaseNumber,IncidentID,Defendant,OffenseName,ChargeStatus,VerdictType,EvidenceID,UsageType,EvidenceUsage
-SYN-2024-00001,1,Fictional Person00008,Homicide,Guilty,Guilty,1.0,Scenario exhibit,Submitted to evaluate the disputed event; not proof of guilt
-SYN-2024-00001,1,Fictional Person00008,Homicide,Guilty,Guilty,3.0,Scenario exhibit,Submitted to evaluate the disputed event; not proof of guilt
-SYN-2024-00001,1,Fictional Person00008,Homicide,Guilty,Guilty,5.0,Scenario exhibit,Submitted to evaluate the disputed event; not proof of guilt
-SYN-2024-00001,1,Fictional Person00008,Homicide,Guilty,Guilty,2.0,Scenario exhibit,Submitted to evaluate the disputed event; not proof of guilt
-SYN-2024-00001,1,Fictional Person00008,Homicide,Guilty,Guilty,4.0,Scenario exhibit,Submitted to evaluate the disputed event; not proof of guilt
-SYN-2024-00001,1,Fictional Person00008,Unlawful weapon possession,Not guilty,Not guilty,,,
-SYN-2024-00001,1,Fictional Person00010,Homicide,Dismissed,,,,

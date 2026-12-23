@@ -1,9 +1,0 @@
-{
-  "same_seed_byte_identical": true,
-  "sha256": {
-    "Judicial_Proceedings_Data.sql": "c06c28e2c44cd223db43b5938a2d982f3f3f5ee478cbf4323fcdc5ce115c7215",
-    "scenario_manifest.json": "5d0330403b9305758b7875c9154fe0e54dd60c6ddef8bd8a6e13dcfb027413fa",
-    "generation_summary.json": "7fe41f316bfbe5bdbe13a7c610c38dd415e8ea773e23c0f88dcf93083dd86cb0",
-    "background_comparison.csv": "5283746f69321d7cee42a68f24369e67772fc161ee9bc3b01e4e6af24ca30cef"
-  }
-}

@@ -1,3 +1,0 @@
-CaseNumber,VictimName,InjuryType,AnatomicalLocation,InjurySeverity,SuspectedCause,ForensicSupport,FindingType,Findings,FindingDate,Examiner
-SYN-2024-00001,Fictional Person00009,Gunshot wound,Chest,Fatal,Disputed incident,Supported by examination; responsible person not determined,Fictional medical examination,Simulated observation: Gunshot wound,2024-04-02,Fictional Person00003
-SYN-2024-00001,Fictional Person00009,Abrasion,Forearm,Moderate,Disputed incident,Supported by examination; responsible person not determined,Fictional medical examination,Simulated observation: Abrasion,2024-04-02,Fictional Person00003

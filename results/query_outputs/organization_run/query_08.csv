@@ -1,4 +1,0 @@
-CaseNumber,EvidenceID,WeaponType,CollectionLocation,ExamType,Findings,Conclusion,UsageType,ConnectionToCase
-SYN-2024-00001,1,Pistol,CENTRAL district; fictional site 1,Ballistics,Fictional examination: observations limited by sample quality,Marks consistent with recovered cartridge; location cannot be inferred,Scenario exhibit,Submitted to evaluate the disputed event; not proof of guilt
-SYN-2024-00001,1,Pistol,CENTRAL district; fictional site 1,Ballistics review,Fictional examination: observations limited by sample quality,Marks are insufficient to associate a specific weapon,Scenario exhibit,Submitted to evaluate the disputed event; not proof of guilt
-SYN-2024-00001,2,Pistol,CENTRAL district; fictional site 1 annex,Ballistics,Fictional examination: observations limited by sample quality,Marks consistent with recovered cartridge; location cannot be inferred,Scenario exhibit,Submitted to evaluate the disputed event; not proof of guilt

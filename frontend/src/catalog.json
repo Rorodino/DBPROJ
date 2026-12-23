@@ -1,0 +1,76 @@
+{
+  "questions": [
+    "Return all criminal cases that are a homicide; specifically return their case number, jurisdiction, date of the alleged offense, defendant’s name, victim’s name, specific charges, and current procedural status.",
+    "Return all civil cases where plaintiff has alleged multiple causes of action, and we are identifying each allegation: the corresponding defendant the damages that have been requested, and disposition of each claim",
+    "Return the  calculated average time between date of an alleged criminal offense, the defendant’s arrest, the filing of formal charges, and final disposition. The returned information should be grouped by offense category and jurisdiction.",
+    "Return all cases where an individual participated in multiple capacities, like serving as a witness in one proceeding, a defendant in another, or a plaintiff in a related civil action.",
+    "Return all cases where an alleged victim sustained multiple injuries, listing the injury type, anatomical location, severity, suspected cause, and whether medical/ forensic evidence supports the allegations.",
+    "Return all civil cases that have multiple plaintiffs and defendants; specifically identify the relationships between the parties, the specific claims asserted against each defendant, and the outcome of each claim.",
+    "Return all homicide investigations that involve multiple crime scenes; specifically include the location of each scene, the estimated time of relevant events, physical evidence collected, and individuals that were believed to have been present.",
+    "Return all criminal cases where multiple weapons were recovered, identifying the weapon type, recovery location, forensic examination results, and whether each weapon was connected to the offense.",
+    "Return all cases involving suspected poisoning, including the substance allegedly administered, toxicological findings, biological samples tested, and the medical examiner’s final conclusions.",
+    "Return all the physical evidence that underwent multiple forensic examinations, listing the evidence identifier, type of examination, testing laboratory, examiner, date of analysis, and reported conclusions.",
+    "Return all forensic evidence items for which chain-of-custody records contain missing information, unexplained transfers, or gaps that go over a specified number of hours.",
+    "Return all cases in which a single forensic expert examined evidence from multiple investigations, including number of examinations conducted, types of examinations, and courts in which the expert testified.",
+    "Return all criminal cases in which two or more witnesses provided conflicting accounts of the same event, identifying the witnesses, disputed event, relevant statements, and dates on which the statements were recorded.",
+    "Return all criminal proceedings in which the prosecution and defense presented expert witnesses who reached different conclusions about the same forensic evidence.",
+    "Return all criminal cases that involve  surveillance recordings, including the recording location, date and time, individuals identified in the footage, and events documented.",
+    "Return all cases where text messages, emails, telephone records, or social media communications were submitted as evidence, identifying the parties involved, communication timestamps, relevant allegations, and admissibility determinations.",
+    "Return all cases where digital evidence was challenged because of authenticity or integrity concerns, specifically identifying the evidence item, alleged defect, expert examination results, and the court’s ruling.",
+    "Return all motions to suppress evidence filed in criminal cases, along with the moving party, evidence challenged, legal basis for suppression, filing date, judicial ruling, and whether the motion was granted in whole or in part.",
+    "Return all civil cases involving requests for temporary restraining orders or preliminary injunctions, including the requested relief, supporting allegations, hearing dates, judicial findings, and final decisions.",
+    "Return all cases involving appeals, including the original judgment, grounds for appeal, appellate court, issues reviewed, and whether the lower court’s decision was affirmed, reversed, modified, or remanded.",
+    "Return all criminal cases where a defendant was convicted of some charges but acquitted of others, identifying the original charges, verdict for each charge, and the final sentence imposed.",
+    "Return all civil cases in which the final monetary award differed from the damages initially requested, showing the amount requested, amount awarded, categories of damages, and percentage difference.",
+    "Return all cases involving multiple defendants who received different dispositions despite being charged in connection with the same incident, identifying the charges, evidence associated with each defendant, and final outcomes.",
+    "Return all cases where the same forensic laboratory, examiner, or investigative agency was associated with evidence that was subsequently excluded by a court, and calculate the frequency of exclusion by laboratory, examiner, and reason.",
+    "Return all homicide cases that involved firearm evidence in which both ballistic examination results and eyewitness testimony were presented, identifying whether the documented conclusions were consistent or contradictory.",
+    "Return all cases in which evidence collected during a single investigation was used in multiple judicial proceedings, including separate criminal prosecutions, related civil cases, and appeals."
+  ],
+  "analyses": {
+    "A01": {
+      "title": "Processing duration",
+      "note": "Days from filing to disposition; missing or reversed dates are excluded from duration statistics. Cases can appear in several offense categories."
+    },
+    "A02": {
+      "title": "Case dispositions",
+      "note": "One observation per criminal case. Not recorded does not necessarily mean pending. Percentages use all cases in each jurisdiction."
+    },
+    "A03": {
+      "title": "Laboratory exclusions",
+      "note": "One evidence-case pair per laboratory/examination type, among pairs with an admissibility record. Ever excluded is not a latest or final ruling; laboratory association does not establish responsibility."
+    },
+    "A04": {
+      "title": "Custody documentation",
+      "note": "Documentation flags are screening indicators, not proven custody breaks. No custody records is a separate group. Percentages use evidence-case pairs with admissibility records."
+    },
+    "A05": {
+      "title": "Requested and awarded damages",
+      "note": "Means use the same claims with all damage components recorded and nonnegative. Unknown awards are not zero. Currency is not stored in the schema."
+    },
+    "A06": {
+      "title": "Complexity and duration",
+      "note": "Each point is a case with valid filing-to-disposition dates. Counts describe all recorded activity; longer cases may accumulate more activity. Correlation is descriptive, not causal."
+    },
+    "A07": {
+      "title": "Recorded witness conflicts",
+      "note": "Denominator: criminal cases with at least two distinct witnesses for the same known event. Only explicitly recorded conflicts count; reversed statement pairs are deduplicated."
+    },
+    "A08": {
+      "title": "Shared evidence",
+      "note": "Each unordered related case pair appears once, including pairs with no shared evidence. Both cases must satisfy filters. Appeals have no separate evidence-use link."
+    },
+    "A09": {
+      "title": "Suppression motions",
+      "note": "One observation per suppression motion, including motions without evidence links. Evidence links are not unique evidence items across motions. Rulings and scope retain recorded labels."
+    },
+    "A10": {
+      "title": "Appeal outcomes",
+      "note": "One observation per appeal; repeat appeals count separately. Filters refer to the original case filing date and jurisdiction. Original-case counts are not additive across outcomes."
+    },
+    "A11": {
+      "title": "Expert conclusion text",
+      "note": "Compares distinct prosecution/defense experts linked to the same evidence in the same case. Different nonempty text is not proof of contradictory scientific conclusions."
+    }
+  }
+}

@@ -173,7 +173,7 @@ CREATE TABLE ForensicExaminations (
     Findings VARCHAR(2000),
     Conclusion VARCHAR(2000),
     PRIMARY KEY (ExamID),
-    UNIQUE (ExamID, ExaminerID),
+    UNIQUE (ExaminerID, ExamID),
     FOREIGN KEY (EvidenceID) REFERENCES Evidence(EvidenceID),
     FOREIGN KEY (ExaminerID) REFERENCES People(PersonID),
     FOREIGN KEY (LabID) REFERENCES Laboratories(LabID)

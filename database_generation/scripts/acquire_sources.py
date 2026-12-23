@@ -19,6 +19,7 @@ PAGES = {
 }
 
 
+# this function is meant to calculate distirbutions from saved aggregates
 def derive():
     """Calculate distributions from saved aggregates and published table cells."""
     raw = json.loads((DEST / 'bpd_2024_counts.json').read_text())['response']
@@ -57,6 +58,7 @@ def derive():
     return distribution
 
 
+# we need to download all the data
 def download():
     DEST.mkdir(parents=True, exist_ok=True)
     log = []

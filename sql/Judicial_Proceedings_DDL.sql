@@ -21,6 +21,7 @@ CREATE TABLE Cases (
     FinalDisposition VARCHAR(100),
     DispositionDate DATE,
     PRIMARY KEY (CaseID),
+    UNIQUE (CaseNumber),
     FOREIGN KEY (CourtID) REFERENCES Courts(CourtID)
 );
 
@@ -404,6 +405,7 @@ CREATE TABLE Charges (
     ArrestDate DATE,
     ChargeStatus VARCHAR(100),
     PRIMARY KEY (ChargeID),
+    UNIQUE (ChargeID, CaseID),
     UNIQUE (CaseID, ChargeID, DefendantID),
     FOREIGN KEY (CaseID) REFERENCES Cases(CaseID),
     FOREIGN KEY (CaseID, DefendantID) REFERENCES CaseParticipants(CaseID, ParticipantID)
@@ -422,6 +424,7 @@ CREATE TABLE EvidenceUsage (
     FOREIGN KEY (EvidenceID) REFERENCES Evidence(EvidenceID),
     FOREIGN KEY (CaseID) REFERENCES Cases(CaseID),
     FOREIGN KEY (CaseID, DefendantID) REFERENCES CaseParticipants(CaseID, ParticipantID),
+    FOREIGN KEY (ChargeID, CaseID) REFERENCES Charges(ChargeID, CaseID),
     FOREIGN KEY (CaseID, ChargeID, DefendantID) REFERENCES Charges(CaseID, ChargeID, DefendantID)
 );
 

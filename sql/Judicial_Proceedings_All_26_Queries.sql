@@ -35,16 +35,22 @@ ORDER BY c.CaseNumber, cl.ClaimID;
 
 -- Question 3
 SELECT ct.Jurisdiction, ch.OffenseCategory,
+       COUNT(*) AS CaseCount, COUNT(c.DispositionDate) AS DisposedCaseCount,
        AVG(DATEDIFF(ch.ArrestDate, i.IncidentDate)) AS AvgDaysOffenseToArrest,
        AVG(DATEDIFF(ch.ChargeDate, ch.ArrestDate)) AS AvgDaysArrestToCharges,
-       AVG(DATEDIFF(v.VerdictDate, ch.ChargeDate)) AS AvgDaysChargesToFinalDisposition,
-       AVG(DATEDIFF(v.VerdictDate, i.IncidentDate)) AS AvgDaysOffenseToFinalDisposition
+       AVG(DATEDIFF(c.DispositionDate, ch.ChargeDate)) AS AvgDaysChargesToFinalDisposition,
+       AVG(DATEDIFF(c.DispositionDate, i.IncidentDate)) AS AvgDaysOffenseToFinalDisposition
 FROM Cases c
 JOIN Courts ct ON c.CourtID = ct.CourtID
-JOIN CaseIncidents ci ON c.CaseID = ci.CaseID
-JOIN Incidents i ON ci.IncidentID = i.IncidentID
-JOIN Charges ch ON c.CaseID = ch.CaseID
-LEFT JOIN Verdicts v ON ch.ChargeID = v.ChargeID
+JOIN (
+    SELECT ci.CaseID, MIN(i.IncidentDate) AS IncidentDate
+    FROM CaseIncidents ci JOIN Incidents i ON ci.IncidentID = i.IncidentID
+    GROUP BY ci.CaseID
+) i ON i.CaseID = c.CaseID
+JOIN (
+    SELECT CaseID, OffenseCategory, MIN(ArrestDate) AS ArrestDate, MIN(ChargeDate) AS ChargeDate
+    FROM Charges GROUP BY CaseID, OffenseCategory
+) ch ON ch.CaseID = c.CaseID
 WHERE c.CaseType = 'Criminal'
 GROUP BY ct.Jurisdiction, ch.OffenseCategory;
 
@@ -148,29 +154,29 @@ FROM Evidence e
 JOIN ForensicExaminations fe ON e.EvidenceID = fe.EvidenceID
 JOIN Laboratories l ON fe.LabID = l.LabID
 JOIN People p ON fe.ExaminerID = p.PersonID
-WHERE e.EvidenceID IN (
-    SELECT EvidenceID FROM ForensicExaminations GROUP BY EvidenceID HAVING COUNT(*) > 1
-)
+WHERE NOT EXISTS (SELECT 1 FROM DigitalEvidence de WHERE de.EvidenceID = e.EvidenceID)
+  AND e.EvidenceID IN (
+      SELECT EvidenceID FROM ForensicExaminations GROUP BY EvidenceID HAVING COUNT(*) > 1
+  )
 ORDER BY e.EvidenceID, fe.ExamDate;
 
 -- Question 11
-SELECT cc.EvidenceID, cc.CustodyID, cc.FromPersonID, cc.ToPersonID,
+SELECT e.EvidenceID, cc.CustodyID, cc.FromPersonID, cc.ToPersonID,
        cc.TransferTime, cc.TransferReason, cc.DocumentationStatus,
-       TIMESTAMPDIFF(HOUR,
-           (SELECT MAX(prev.TransferTime) FROM ChainOfCustody prev
-            WHERE prev.EvidenceID = cc.EvidenceID AND prev.TransferTime < cc.TransferTime),
-           cc.TransferTime) AS HoursSincePreviousTransfer
-FROM ChainOfCustody cc
-WHERE cc.FromPersonID IS NULL OR cc.TransferReason IS NULL
-   OR cc.DocumentationStatus IS NULL
-   OR LOWER(cc.DocumentationStatus) NOT IN ('signed', 'complete', 'verified')
-   OR (SELECT prev.ToPersonID FROM ChainOfCustody prev
-       WHERE prev.EvidenceID = cc.EvidenceID AND prev.TransferTime < cc.TransferTime
-       ORDER BY prev.TransferTime DESC LIMIT 1) <> cc.FromPersonID
-   OR TIMESTAMPDIFF(HOUR,
-           (SELECT MAX(prev.TransferTime) FROM ChainOfCustody prev
-            WHERE prev.EvidenceID = cc.EvidenceID AND prev.TransferTime < cc.TransferTime),
-           cc.TransferTime) > 24;
+       TIMESTAMPDIFF(SECOND, prev.TransferTime, cc.TransferTime) / 3600.0 AS HoursSincePreviousTransfer
+FROM Evidence e
+LEFT JOIN ChainOfCustody cc ON cc.EvidenceID = e.EvidenceID
+LEFT JOIN ChainOfCustody prev ON prev.CustodyID = (
+    SELECT p.CustodyID FROM ChainOfCustody p
+    WHERE p.EvidenceID = cc.EvidenceID
+      AND (p.TransferTime < cc.TransferTime
+           OR (p.TransferTime = cc.TransferTime AND p.CustodyID < cc.CustodyID))
+    ORDER BY p.TransferTime DESC, p.CustodyID DESC LIMIT 1
+)
+WHERE cc.FromPersonID IS NULL OR NULLIF(TRIM(cc.TransferReason), '') IS NULL
+   OR COALESCE(LOWER(TRIM(cc.DocumentationStatus)), '') NOT IN ('signed', 'complete', 'verified')
+   OR prev.ToPersonID <> cc.FromPersonID
+   OR TIMESTAMPDIFF(SECOND, prev.TransferTime, cc.TransferTime) > 24 * 3600;
 
 -- Question 12
 SELECT p.PersonID, CONCAT(p.FirstName, ' ', p.LastName) AS Examiner,
@@ -181,7 +187,7 @@ SELECT p.PersonID, CONCAT(p.FirstName, ' ', p.LastName) AS Examiner,
 FROM People p
 JOIN ForensicExaminations fe ON p.PersonID = fe.ExaminerID
 JOIN Evidence e ON fe.EvidenceID = e.EvidenceID
-LEFT JOIN ExpertTestimony et ON et.ExaminerID = p.PersonID
+LEFT JOIN ExpertTestimony et ON et.ExamID = fe.ExamID AND et.ExaminerID = p.PersonID
 LEFT JOIN Cases c ON et.CaseID = c.CaseID
 LEFT JOIN Courts ct ON c.CourtID = ct.CourtID
 GROUP BY p.PersonID, p.FirstName, p.LastName
@@ -199,7 +205,8 @@ JOIN WitnessStatements s2 ON sc.Statement2ID = s2.StatementID
 JOIN Cases c ON s1.CaseID = c.CaseID AND s2.CaseID = c.CaseID
 JOIN People p1 ON s1.PersonID = p1.PersonID
 JOIN People p2 ON s2.PersonID = p2.PersonID
-LEFT JOIN IncidentEvents ie ON s1.EventID = ie.EventID
+JOIN IncidentEvents ie ON s1.EventID = ie.EventID
+JOIN CaseIncidents ci ON ci.CaseID = c.CaseID AND ci.IncidentID = ie.IncidentID
 WHERE c.CaseType = 'Criminal' AND s1.EventID = s2.EventID
   AND s1.PersonID <> s2.PersonID;
 
@@ -210,7 +217,7 @@ SELECT c.CaseNumber, e.EvidenceID,
        CONCAT(p2.FirstName, ' ', p2.LastName) AS DefenseExpert,
        t2.Conclusion AS DefenseConclusion
 FROM ExpertTestimony t1
-JOIN ExpertTestimony t2 ON t1.CaseID = t2.CaseID AND t1.TestimonyID <> t2.TestimonyID
+JOIN ExpertTestimony t2 ON t1.CaseID = t2.CaseID AND t1.ExaminerID <> t2.ExaminerID
 JOIN Cases c ON t1.CaseID = c.CaseID
 JOIN ForensicExaminations f1 ON t1.ExamID = f1.ExamID
 JOIN ForensicExaminations f2 ON t2.ExamID = f2.ExamID AND f1.EvidenceID = f2.EvidenceID
@@ -220,7 +227,9 @@ JOIN People p2 ON t2.ExaminerID = p2.PersonID
 WHERE c.CaseType = 'Criminal'
   AND LOWER(t1.PresentedBy) = 'prosecution'
   AND LOWER(t2.PresentedBy) = 'defense'
-  AND t1.Conclusion <> t2.Conclusion;
+  AND NULLIF(TRIM(t1.Conclusion), '') IS NOT NULL
+  AND NULLIF(TRIM(t2.Conclusion), '') IS NOT NULL
+  AND BINARY TRIM(t1.Conclusion) <> BINARY TRIM(t2.Conclusion);
 
 -- Question 15
 SELECT DISTINCT c.CaseNumber, sf.FootageID, sf.CameraLocation,
@@ -283,7 +292,7 @@ WHERE c.CaseType = 'Criminal' AND LOWER(m.MotionType) LIKE '%suppress%';
 -- Question 19
 SELECT c.CaseNumber, m.MotionType, m.LegalBasis AS SupportingAllegations,
        m.FilingDate, h.HearingDate, h.Outcome AS HearingOutcome,
-       m.Ruling AS FinalDecision, m.RulingDate
+       m.Ruling AS FinalDecision, m.RulingScope, m.RulingDate
 FROM Cases c
 JOIN Motions m ON c.CaseID = m.CaseID
 LEFT JOIN Hearings h ON h.CaseID = c.CaseID
@@ -313,11 +322,12 @@ JOIN CaseParticipants cp ON ch.DefendantID = cp.ParticipantID
 JOIN People p ON cp.PersonID = p.PersonID
 JOIN Verdicts v ON ch.ChargeID = v.ChargeID
 LEFT JOIN Sentences s ON s.DefendantID = cp.ParticipantID AND s.CaseID = c.CaseID
+   AND LOWER(v.VerdictType) IN ('guilty', 'guilty plea')
 WHERE c.CaseType = 'Criminal'
   AND EXISTS (
       SELECT 1 FROM Charges cg JOIN Verdicts vg ON cg.ChargeID = vg.ChargeID
       WHERE cg.CaseID = ch.CaseID AND cg.DefendantID = ch.DefendantID
-        AND LOWER(vg.VerdictType) = 'guilty'
+        AND LOWER(vg.VerdictType) IN ('guilty', 'guilty plea')
   )
   AND EXISTS (
       SELECT 1 FROM Charges ca JOIN Verdicts va ON ca.ChargeID = va.ChargeID
@@ -327,15 +337,20 @@ WHERE c.CaseType = 'Criminal'
 ORDER BY c.CaseNumber, cp.ParticipantID, ch.ChargeID;
 
 -- Question 22
-SELECT c.CaseNumber, cl.ClaimID, cl.ClaimType, d.DamageType,
-       d.AmountRequested, d.AmountAwarded,
-       ROUND(100.0 * (d.AmountAwarded - d.AmountRequested) / NULLIF(d.AmountRequested, 0), 2)
-           AS PercentageDifference
+SELECT c.CaseNumber,
+       GROUP_CONCAT(DISTINCT cl.ClaimType ORDER BY cl.ClaimType SEPARATOR ', ') AS ClaimTypes,
+       GROUP_CONCAT(DISTINCT d.DamageType ORDER BY d.DamageType SEPARATOR ', ') AS DamageTypes,
+       SUM(d.AmountRequested) AS AmountRequested, SUM(d.AmountAwarded) AS AmountAwarded,
+       ROUND(100.0 * (SUM(d.AmountAwarded) - SUM(d.AmountRequested))
+             / NULLIF(SUM(d.AmountRequested), 0), 2) AS PercentageDifference
 FROM Cases c
 JOIN CivilClaims cl ON c.CaseID = cl.CaseID
-JOIN Damages d ON cl.ClaimID = d.ClaimID
-WHERE c.CaseType = 'Civil'
-  AND d.AmountRequested <> d.AmountAwarded;
+LEFT JOIN Damages d ON cl.ClaimID = d.ClaimID
+WHERE c.CaseType = 'Civil' AND c.DispositionDate IS NOT NULL
+GROUP BY c.CaseID, c.CaseNumber
+HAVING COUNT(*) = COUNT(d.AmountRequested) AND COUNT(*) = COUNT(d.AmountAwarded)
+   AND SUM(d.AmountRequested) <> SUM(d.AmountAwarded)
+ORDER BY c.CaseNumber;
 
 -- Question 23
 SELECT c.CaseNumber, i.IncidentID, CONCAT(p.FirstName, ' ', p.LastName) AS Defendant,
@@ -349,16 +364,19 @@ JOIN CaseParticipants cp ON ch.DefendantID = cp.ParticipantID
 JOIN People p ON cp.PersonID = p.PersonID
 LEFT JOIN Verdicts v ON ch.ChargeID = v.ChargeID
 LEFT JOIN EvidenceUsage eu ON eu.CaseID = c.CaseID
-   AND (eu.DefendantID IS NULL OR eu.DefendantID = ch.DefendantID)
+   AND (eu.DefendantID = ch.DefendantID OR eu.ChargeID = ch.ChargeID)
    AND (eu.ChargeID IS NULL OR eu.ChargeID = ch.ChargeID)
 LEFT JOIN Evidence e ON eu.EvidenceID = e.EvidenceID AND e.IncidentID = i.IncidentID
 WHERE c.CaseType = 'Criminal'
+  AND c.DispositionDate IS NOT NULL
+  AND (SELECT COUNT(*) FROM CaseIncidents WHERE CaseID = c.CaseID) = 1
+  AND LOWER(COALESCE(v.VerdictType, ch.ChargeStatus, 'pending')) <> 'pending'
   AND EXISTS (
       SELECT 1 FROM Charges ch2
       LEFT JOIN Verdicts v2 ON ch2.ChargeID = v2.ChargeID
       WHERE ch2.CaseID = c.CaseID AND ch2.DefendantID <> ch.DefendantID
-        AND (COALESCE(v2.VerdictType, '') <> COALESCE(v.VerdictType, '')
-             OR ch2.ChargeStatus <> ch.ChargeStatus)
+        AND LOWER(COALESCE(v2.VerdictType, ch2.ChargeStatus, 'pending')) <> 'pending'
+        AND COALESCE(v2.VerdictType, ch2.ChargeStatus) <> COALESCE(v.VerdictType, ch.ChargeStatus)
   )
 ORDER BY c.CaseNumber, ch.DefendantID, ch.ChargeID;
 
@@ -384,7 +402,8 @@ JOIN Incidents i ON ci.IncidentID = i.IncidentID
 JOIN Evidence e ON e.IncidentID = i.IncidentID
 JOIN Weapons w ON e.EvidenceID = w.EvidenceID
 JOIN ForensicExaminations fe ON fe.EvidenceID = e.EvidenceID
-JOIN WitnessStatements ws ON ws.CaseID = c.CaseID
+JOIN WitnessStatements ws ON ws.CaseID = c.CaseID AND LOWER(ws.StatementType) = 'eyewitness'
+JOIN IncidentEvents ev ON ev.EventID = ws.EventID AND ev.IncidentID = i.IncidentID
 JOIN People p ON ws.PersonID = p.PersonID
 WHERE c.CaseType = 'Criminal'
   AND LOWER(i.IncidentType) LIKE '%homicide%'

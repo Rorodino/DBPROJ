@@ -194,7 +194,7 @@ export function Evidence({ id }) {
   }))
   return (
     <>
-      <Heading title="Evidence" sub={rows.length + ' exhibits'}>
+      <Heading title="Evidence" sub={rows.length === 1 ? '1 exhibit' : rows.length + ' exhibits'}>
         <Csv name="evidence" rows={rows} />
       </Heading>
       <div className="filters">

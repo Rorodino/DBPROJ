@@ -79,17 +79,20 @@ const queries = titles.map((title, i) => ({
   id: String(i + 1),
 }))
 const caveats = {
-  3: 'The supplied SQL measures final disposition using verdict dates.',
+  3: 'Each case counts once per offense category. Intervals start at the earliest recorded incident, arrest and charge. Final intervals use the case disposition date.',
   5: 'Multiple medical findings may describe the same injury.',
   6: 'The relationship field describes linked cases. Individual party relationships are unavailable.',
-  10: 'Results include digital exhibits.',
-  11: 'The threshold uses completed hours. Missing details and inconsistent transfers also qualify.',
+  9: 'The examiner conclusion comes from the laboratory examination. Open the case records for medical findings.',
+  10: 'Physical exhibits include documents, weapons and biological samples. Digital records and surveillance are excluded.',
+  11: 'Gaps must exceed the selected hours. Missing details and inconsistent transfers also qualify.',
   12: 'Results are grouped by examiner across investigations.',
   14: 'Different wording alone cannot establish scientific disagreement.',
   19: 'Hearings are linked at the case level.',
-  22: 'Differences are calculated per damage component.',
+  21: 'Sentences apply to the defendant in the case. An acquittal carries no sentence.',
+  22: 'Totals include all damage components in a case. Cases with incomplete amounts are excluded.',
+  23: 'Only closed cases with one incident qualify. Charges link to cases, so attribution is ambiguous when a case covers multiple incidents.',
   24: 'The schema supports counts by laboratory, examiner and exclusion reason. Investigative agency links are unavailable.',
-  25: 'Compare the testimony and findings directly. Consistency has no stored classification.',
+  25: 'The records pair eyewitness statements with ballistic findings from the same incident. Court presentation and consistency require separate review.',
   26: 'Appeals refer to the original cases. Evidence use on appeal is unverified.',
 }
 const ignore = new Set(
@@ -115,6 +118,8 @@ function words(text) {
 }
 export function suggest(q) {
   if (!q.trim()) return queries
+  const number = q.trim().match(/^(?:q(?:uery|uestion)?\s*)?0*(\d+)$/i)
+  if (number) return queries.filter((item) => item.id === number[1])
   const terms = words(q)
   return queries
     .map((item) => {
@@ -125,7 +130,7 @@ export function suggest(q) {
           s + (name.some((w) => w.startsWith(t)) ? 4 : body.some((w) => w.startsWith(t)) ? 1 : 0),
         0,
       )
-      return { ...item, score: item.id === q.trim() ? 100 : score }
+      return { ...item, score }
     })
     .filter((x) => x.score > 0)
     .sort((a, b) => b.score - a.score)

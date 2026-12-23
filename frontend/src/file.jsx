@@ -88,11 +88,13 @@ function Posture({ c, records, select }) {
     stages.push({ label: 'Appeal', value: a.row.Decision || 'Pending' })
   const groups = [
     ['Bench', ['Judge']],
-    ['Plaintiff & prosecution', ['Plaintiff', 'Prosecutor']],
+    ['Plaintiff & prosecution', ['Plaintiff', 'Plaintiff counsel', 'Prosecutor']],
     ['Defense', ['Defendant', 'Defense counsel']],
     ['Other participants', []],
   ]
   const asButtons = (rows) => rows.map((n) => <RecordButton key={n.id} node={n} select={select} />)
+  const recordsFor = (...tables) => records.filter((n) => tables.includes(n.table))
+  const otherEvidence = recordsFor('Evidence').filter((n) => !c.evidence.includes(n))
   return (
     <>
       <section className="panel posture">
@@ -125,15 +127,15 @@ function Posture({ c, records, select }) {
         </div>
       </section>
       {[
-        ['Charges & claims', ['Charges', 'CivilClaims', 'Damages']],
-        ['Evidence', ['Evidence']],
+        ['Charges & claims', recordsFor('Charges', 'CivilClaims', 'Damages')],
+        ['Case evidence', c.evidence],
+        ['Other evidence from the investigation', otherEvidence],
         [
           'Proceedings & decisions',
-          ['Motions', 'Hearings', 'Verdicts', 'Sentences', 'Appeals', 'EvidenceAdmissibility'],
+          recordsFor('Motions', 'Hearings', 'Verdicts', 'Sentences', 'Appeals', 'EvidenceAdmissibility'),
         ],
-        ['Related cases', ['RelatedCases']],
-      ].map(([name, tables]) => {
-        const rows = records.filter((n) => tables.includes(n.table))
+        ['Related cases', recordsFor('RelatedCases')],
+      ].map(([name, rows]) => {
         return rows.length ? (
           <section key={name} className="panel block">
             <h2>{name}</h2>

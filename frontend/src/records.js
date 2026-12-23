@@ -70,16 +70,6 @@ function label(table, r) {
   return title(keys.map((k) => r[k]).find(Boolean) || human(table))
 }
 
-function groupBy(nodes, field) {
-  const groups = new Map()
-  for (const node of nodes) {
-    const key = node.row[field]
-    if (!groups.has(key)) groups.set(key, [])
-    groups.get(key).push(node)
-  }
-  return groups
-}
-
 // Follow stored key columns, including compound participant and exhibit keys.
 export function makeRecords({ tables, schema, source }) {
   const nodes = {},
@@ -101,7 +91,8 @@ export function makeRecords({ tables, schema, source }) {
         indexes.set(name, new Map(nodes[parent].map((n) => [key(n.row, remote), n])))
       for (const node of nodes[table]) {
         const target = indexes.get(name).get(key(node.row, local))
-        if (!target) continue
+        // Multiple foreign keys can identify the same parent charge.
+        if (!target || node.parents.includes(target)) continue
         node.parents.push(target)
         target.children.push(node)
       }
@@ -129,13 +120,10 @@ export function makeRecords({ tables, schema, source }) {
     return { ...row, ...court, node, matter, search, participants }
   }).sort((a, b) => b.FilingDate.localeCompare(a.FilingDate) || a.CaseID - b.CaseID)
   const caseMap = new Map(cases.map((c) => [c.CaseID, c]))
-  const exhibits = groupBy(nodes.Evidence, 'IncidentID')
   const usage = new Map()
   for (const c of cases) {
     const evidence = new Set()
     for (const n of c.node.children) {
-      if (n.table === 'CaseIncidents')
-        for (const e of exhibits.get(n.row.IncidentID) || []) evidence.add(e)
       if (n.row.EvidenceID) evidence.add(byId.get('Evidence:[' + n.row.EvidenceID + ']'))
       if (n.table === 'Motions')
         for (const child of n.children) {
@@ -148,6 +136,7 @@ export function makeRecords({ tables, schema, source }) {
       }
     }
     evidence.delete(undefined)
+    // A shared incident can have many exhibits but only some enter each proceeding.
     c.evidence = [...evidence]
     for (const e of evidence) {
       if (!usage.has(e)) usage.set(e, [])

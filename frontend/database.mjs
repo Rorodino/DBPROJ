@@ -42,15 +42,27 @@ export function report(id, filters) {
   const params = []
   if (id === '11') {
     const hours = Number(filters.hours ?? 24)
-    if (!Number.isSafeInteger(hours) || hours < 0)
+    if (
+      filters.hours === '' ||
+      !Number.isSafeInteger(hours * 3600) ||
+      !Number.isInteger(hours) ||
+      hours < 0
+    )
       throw new RangeError('Enter whole, nonnegative hours.')
-    sql = sql.replace(/> 24$/, '> ?')
+    sql = sql.replace('> 24 * 3600', '> ? * 3600')
     params.push(hours)
   }
   if (id.startsWith('A')) {
     const { start, end, jurisdiction } = filters
     for (const date of [start, end]) {
-      if (date && !/^\d{4}-\d{2}-\d{2}$/.test(date)) throw new RangeError('Invalid filing date.')
+      if (!date) continue
+      const parsed = new Date(date)
+      if (
+        !/^\d{4}-\d{2}-\d{2}$/.test(date) ||
+        !Number.isFinite(parsed.getTime()) ||
+        parsed.toISOString().slice(0, 10) !== date
+      )
+        throw new RangeError('Invalid filing date.')
     }
     if (start && end && start > end) throw new RangeError('The end date must follow the start date.')
     for (const [marker, alias] of [
@@ -88,12 +100,9 @@ function snapshot() {
       ? (Date.parse(later.slice(0, 10)) - Date.parse(earlier.slice(0, 10))) / 86400000
       : null,
   )
-  db.function('hours_between', (start, end) =>
+  db.function('seconds_between', (start, end) =>
     start && end
-      ? Math.trunc(
-          (Date.parse(end.replace(' ', 'T') + 'Z') - Date.parse(start.replace(' ', 'T') + 'Z')) /
-            3600000,
-        )
+      ? (Date.parse(end.replace(' ', 'T') + 'Z') - Date.parse(start.replace(' ', 'T') + 'Z')) / 1000
       : null,
   )
   db.function('LOCATE', (needle, value) => (value == null ? null : value.indexOf(needle) + 1))
@@ -116,7 +125,7 @@ function snapshot() {
   })
   return (sql, params = []) => {
     const local = sql
-      .replaceAll('TIMESTAMPDIFF(HOUR,', 'hours_between(')
+      .replaceAll('TIMESTAMPDIFF(SECOND,', 'seconds_between(')
       .replaceAll('BINARY TRIM', 'TRIM')
       .replaceAll('LEAST(', 'MIN(')
       .replaceAll('GREATEST(', 'MAX(')

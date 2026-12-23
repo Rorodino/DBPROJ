@@ -91,26 +91,29 @@ For police comparisons the reference denominator is 58,066 records and the gener
 | Case | Scenario | Query coverage |
 | --- | --- | --- |
 | 1 | Homicide; two scenes/weapons/injuries; witness and expert disagreement; custody gap; digital exclusion; mixed verdicts; co-defendant dismissal; appeal | 1, 3–5, 7–8, 10–18, 20–21, 23–26 |
-| 2 | Related civil case; two plaintiffs/defendants, three claims, injunction, reduced awards, reused exhibit and appeal | 2 (blocked), 4, 6, 19–20, 22, 26 |
+| 2 | Related civil case; two plaintiffs/defendants, three claims, injunction, reduced awards, reused exhibit and appeal | 2, 4, 6, 19–20, 22, 26 |
 | 3 | Suspected poisoning, biological sample, toxicology and medical finding; shared examiner | 9, 12 |
 | 4 | Ordinary dismissed criminal case with no forensic exhibits or special complications | Negative controls listed in manifest |
 | 5 | Single-claim civil judgment; requested equals awarded; no motion or appeal | Negative controls for 2, 6, 19, 20, 22, 26 |
 
-All 26 English questions in the Phase I DOCX and their SQL were read. All SQL statements executed without error on the populated database; 25 returned results. `results/validation/query_smoke_counts.json` and a few bounded sample rows in `results/validation/query_smoke_samples.tsv` record the smoke test. This is **not the independent semantic query-validation runner** assigned to the next agent.
+### Query checks and interpretation
 
-Integration issues (query file deliberately unchanged):
+All 26 questions returned rows on the supplied dataset in both MySQL and the SQLite snapshot. The checks below refer to this dataset.
 
-- **Q2 is impossible as written:** it groups by unique `ClaimID` and requires count > 1. Case 2 contains two causes for one plaintiff and three total claims, but the current query correctly returns zero under its own predicate. The intended grouping needs review during integration.
-- Q3 measures charge-to-**verdict** time, omitting dismissed/diverted cases with no verdict and not using `Cases.DispositionDate`. Do not label it the duration of all final dispositions.
-- Q4 also finds shared counsel serving different roles across proceedings; not every result represents a fact witness becoming a party.
-- Q12 returns examiner aggregates, not individual case rows; Q10/Q11 return evidence/custody rows. Q24 associates exclusions with examiners but cannot establish responsibility for an exclusion.
-- Q19 joins all case hearings rather than a specific motion hearing. No direct motion-hearing key exists.
-- Q21 displays a defendant-level sentence alongside each charge, including an acquitted charge; the sentence belongs to the convicted defendant, not that acquitted count.
-- Q25 retrieves ballistic findings and statements but does not classify agreement or contradiction. Q26 attaches appeals to original proceedings rather than modeling appeals as new `Cases` rows.
+- Q2 qualifies each plaintiff with multiple distinct claim types in one case. Two of Case 2's three claims qualify.
+- Q3 counts each case once per offense category. It uses the earliest incident date for the case, the earliest arrest and charge dates in the category, and the case disposition date. Open cases contribute only to intervals with known endpoints.
+- Q4 includes counsel serving different roles across proceedings. Q6 describes related cases. The schema has no separate relationship table for individuals.
+- Q10 excludes items recorded in DigitalEvidence. Q11 checks precise elapsed time and custody documentation. A missing history also qualifies. The first weapon in Case 1 has a 74-hour gap and a missing signature.
+- Q12 summarizes examinations by expert. Q24 counts exclusions by laboratory, examiner and reason. An association alone cannot establish responsibility for an exclusion.
+- Q19 reports hearings for the case because the schema lacks a direct motion-to-hearing link.
+- Q21 shows sentencing information on convictions only. The sentence belongs to the defendant in the case.
+- Q22 compares complete case totals. Case 5 is excluded because its requested and awarded amounts are equal.
+- Q23 limits comparisons to disposed cases with a single incident because charges link to cases.
+- Q25 pairs findings with eyewitness accounts for review. The schema does not classify agreement. Q26 shows shared exhibits and any appeals of the linked cases. Evidence use on appeal requires independent confirmation.
 
 ## Row counts
 
-Counts below match the loaded database and `results/validation/population_verification.json`.
+Counts below match the loaded database and `outputs/generation_summary.json`.
 
 | Table | Rows |
 | --- | ---: |
